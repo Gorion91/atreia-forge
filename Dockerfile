@@ -1,5 +1,5 @@
-# Stage 1: Build static SPA bundle
-FROM node:22-alpine AS builder
+# Stage 1: Build static SPA bundle natively on the host build platform (avoids slow QEMU emulation for ARM64)
+FROM --platform=$BUILDPLATFORM node:22-alpine AS builder
 WORKDIR /app
 
 ARG VITE_GIT_SHA=docker
