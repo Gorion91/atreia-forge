@@ -87,6 +87,8 @@ export interface CraftingPreset {
   id: string;
   name: string;
   createdAt: string;
+  updatedAt?: string;
+  note?: string;
   queue: QueueEntry[];
 }
 
@@ -96,6 +98,7 @@ export interface CharacterProfile {
   faction: Faction;
   professions: Record<Profession, number>;
   queue: QueueEntry[];
+  activeListId?: string | null;
   ownedItems: Record<string, number>;
   buyOverrides: Record<string, boolean>;
   globalIgnoreCombo: boolean;

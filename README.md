@@ -5,7 +5,7 @@ Calcolatore di crafting e pianificatore di raccolta multi-risorsa costruito su m
 ## Funzionalità principali
 
 * **Solo AION 2 Global:** 513 ricette normalizzate su tutte e 5 le professioni (*Blacksmithing, Armorsmithing, Handicrafting, Alchemy, Cooking*), inclusi 63 link automatici ai proc *Splendent* e le ricette *Transfer Crafting*, senza armi mitiche KR-only.
-* **Coda multi-oggetto + Preset:** combina X oggetti diversi e Y copie, salva preset riutilizzabili per ogni PG (main + alt).
+* **Coda multi-oggetto + Crafting List condivisibili (`AF1:...`):** combina X oggetti diversi e Y copie, salva liste riutilizzabili (es. *Ludra Raid Prep*), unisci più liste nella coda e **condividile su Discord** tramite codice compatto `AF1:...` o link diretto `?list=AF1:...` (con anteprima di importazione e adattamento automatico Elyos ↔ Asmodian).
 * **Calcolo Probabilistico & Combo:**
   * Livelli professioni (1–100, mostrati anche come *Novice 1–50 / Professional 1–50*).
   * **Minimo** (0 fallimenti), **Medio (EV)** e **Prudente 85%** (Binomiale Negativa / DP esatta).

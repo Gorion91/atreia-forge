@@ -2,11 +2,14 @@ import { useMemo, useState } from 'react';
 import {
   AlertTriangle,
   Bookmark,
+  Download,
   FolderOpen,
   Minus,
   Plus,
   Search,
+  Share2,
   Sparkles,
+  Swords,
   Trash2,
   Wand2,
 } from 'lucide-react';
@@ -30,9 +33,10 @@ interface RecipePickerAndQueueProps {
   onRemoveQueueEntry: (entryId: string) => void;
   onClearQueue: () => void;
   onSavePreset: (name: string) => void;
-  onLoadPreset: (presetId: string) => void;
-  onDeletePreset: (presetId: string) => void;
+  onUpdateActiveList: () => void;
+  onOpenListsModal: (tab: 'saved' | 'import' | 'share') => void;
   onLoadDemo: () => void;
+  onLoadLudraDemo: () => void;
 }
 
 export function RecipePickerAndQueue({
@@ -45,16 +49,21 @@ export function RecipePickerAndQueue({
   onRemoveQueueEntry,
   onClearQueue,
   onSavePreset,
-  onLoadPreset,
-  onDeletePreset,
+  onUpdateActiveList,
+  onOpenListsModal,
   onLoadDemo,
+  onLoadLudraDemo,
 }: RecipePickerAndQueueProps) {
   const [query, setQuery] = useState('');
   const [selectedProf, setSelectedProf] = useState<Profession | 'ALL'>('ALL');
   const [showAllFactions, setShowAllFactions] = useState(false);
   const [transferOnly, setTransferOnly] = useState(false);
   const [presetName, setPresetName] = useState('');
-  const [showPresets, setShowPresets] = useState(false);
+
+  const activeList = useMemo(
+    () => profile.presets.find((p) => p.id === profile.activeListId) || null,
+    [profile.presets, profile.activeListId]
+  );
 
   const recipesById = useMemo(() => {
     const m = new Map<string, Recipe>();
@@ -145,7 +154,6 @@ export function RecipePickerAndQueue({
     if (!trimmed || profile.queue.length === 0) return;
     onSavePreset(trimmed);
     setPresetName('');
-    setShowPresets(true);
   };
 
   return (
@@ -304,48 +312,98 @@ export function RecipePickerAndQueue({
               {profile.queue.length}
             </span>
           </div>
-          <div className="flex items-center gap-1.5">
+          <div className="flex flex-wrap items-center gap-1.5">
             <button
               type="button"
-              onClick={() => setShowPresets((s) => !s)}
-              className="inline-flex items-center gap-1 rounded-lg border border-slate-700/70 bg-slate-900/70 px-2 py-1 text-[11px] font-semibold text-slate-300 transition hover:border-slate-500 hover:text-white"
+              onClick={() => onOpenListsModal('saved')}
+              className="inline-flex items-center gap-1 rounded-lg border border-slate-700/70 bg-slate-900/70 px-2 py-1 text-[11px] font-semibold text-slate-200 transition hover:border-slate-500 hover:text-white"
             >
-              <FolderOpen className="h-3.5 w-3.5" aria-hidden="true" />
+              <FolderOpen className="h-3.5 w-3.5" style={{ color: 'var(--accent-primary)' }} aria-hidden="true" />
               {t.presetsTitle} ({profile.presets.length})
             </button>
+            <button
+              type="button"
+              onClick={() => onOpenListsModal('import')}
+              className="inline-flex items-center gap-1 rounded-lg border border-slate-700/70 bg-slate-900/70 px-2 py-1 text-[11px] font-semibold text-slate-300 transition hover:border-slate-500 hover:text-white"
+            >
+              <Download className="h-3.5 w-3.5" aria-hidden="true" />
+              {t.importCodeBtn}
+            </button>
             {profile.queue.length > 0 && (
-              <button
-                type="button"
-                onClick={onClearQueue}
-                className="inline-flex items-center gap-1 rounded-lg border border-rose-500/30 bg-rose-500/10 px-2 py-1 text-[11px] font-semibold text-rose-300 transition hover:bg-rose-500/20"
-              >
-                <Trash2 className="h-3 w-3" aria-hidden="true" />
-                {t.clearQueue}
-              </button>
+              <>
+                <button
+                  type="button"
+                  onClick={() => onOpenListsModal('share')}
+                  className="inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-semibold transition"
+                  style={{
+                    borderColor: 'var(--accent-border)',
+                    background: 'var(--accent-soft)',
+                    color: 'var(--accent-primary)',
+                  }}
+                >
+                  <Share2 className="h-3.5 w-3.5" aria-hidden="true" />
+                  {t.shareCodeBtn}
+                </button>
+                <button
+                  type="button"
+                  onClick={onClearQueue}
+                  aria-label={t.clearQueue}
+                  title={t.clearQueue}
+                  className="inline-flex items-center gap-1 rounded-lg border border-rose-500/30 bg-rose-500/10 px-2 py-1 text-[11px] font-semibold text-rose-300 transition hover:bg-rose-500/20"
+                >
+                  <Trash2 className="h-3 w-3" aria-hidden="true" />
+                </button>
+              </>
             )}
           </div>
         </div>
 
+        {activeList && profile.queue.length > 0 && (
+          <div className="flex items-center justify-between gap-2 rounded-lg border border-slate-800 bg-slate-950/75 px-2.5 py-1.5 text-[11px]">
+            <span className="truncate text-slate-300">
+              <span className="text-slate-500">{t.activeListBadge}: </span>
+              <strong style={{ color: 'var(--accent-primary)' }}>{activeList.name}</strong>
+            </span>
+            <button
+              type="button"
+              onClick={onUpdateActiveList}
+              className="shrink-0 rounded border border-slate-700 bg-slate-900 px-2 py-0.5 text-[10px] font-semibold text-slate-200 hover:border-slate-500"
+            >
+              {t.updateActiveListBtn}
+            </button>
+          </div>
+        )}
+
         {profile.queue.length === 0 ? (
-          <div className="flex flex-col items-center gap-3 rounded-xl border border-dashed border-slate-700/70 bg-slate-950/50 px-4 py-6 text-center">
+          <div className="flex flex-col items-center gap-2.5 rounded-xl border border-dashed border-slate-700/70 bg-slate-950/50 px-4 py-6 text-center">
             <Sparkles className="h-6 w-6 text-slate-500" aria-hidden="true" />
             <div>
               <p className="text-sm font-semibold text-slate-300">{t.queueEmpty}</p>
               <p className="mt-1 text-xs text-slate-400">{t.queueEmptyHint}</p>
             </div>
-            <button
-              type="button"
-              onClick={onLoadDemo}
-              className="inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition"
-              style={{
-                borderColor: 'var(--accent-border)',
-                background: 'var(--accent-soft)',
-                color: 'var(--accent-primary)',
-              }}
-            >
-              <Wand2 className="h-3.5 w-3.5" aria-hidden="true" />
-              {t.quickDemoBtn}
-            </button>
+            <div className="flex flex-wrap justify-center gap-2">
+              <button
+                type="button"
+                onClick={onLoadLudraDemo}
+                className="inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition"
+                style={{
+                  borderColor: 'var(--accent-border)',
+                  background: 'var(--accent-soft)',
+                  color: 'var(--accent-primary)',
+                }}
+              >
+                <Swords className="h-3.5 w-3.5" aria-hidden="true" />
+                {t.quickLudraDemoBtn}
+              </button>
+              <button
+                type="button"
+                onClick={onLoadDemo}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-900/80 px-3 py-1.5 text-xs font-semibold text-slate-200 transition hover:border-slate-500"
+              >
+                <Wand2 className="h-3.5 w-3.5" aria-hidden="true" />
+                {t.quickDemoBtn}
+              </button>
+            </div>
           </div>
         ) : (
           <div className="flex flex-col gap-2">
@@ -434,49 +492,6 @@ export function RecipePickerAndQueue({
           </div>
         )}
 
-        {/* Saved presets drawer */}
-        {showPresets && (
-          <div className="border-t border-slate-800 pt-3">
-            {profile.presets.length === 0 ? (
-              <p className="text-xs text-slate-500">{t.noPresets}</p>
-            ) : (
-              <div className="flex flex-col gap-1.5">
-                {profile.presets.map((pr) => (
-                  <div
-                    key={pr.id}
-                    className="flex items-center justify-between gap-2 rounded-lg border border-slate-800 bg-slate-950/70 px-2.5 py-1.5 text-xs"
-                  >
-                    <div className="min-w-0 flex-1">
-                      <p className="truncate font-semibold text-slate-200">{pr.name}</p>
-                      <p className="text-[10px] text-slate-500">{pr.queue.length} items</p>
-                    </div>
-                    <div className="flex items-center gap-1">
-                      <button
-                        type="button"
-                        onClick={() => onLoadPreset(pr.id)}
-                        className="rounded-md px-2 py-1 text-[11px] font-semibold"
-                        style={{
-                          background: 'var(--accent-soft)',
-                          color: 'var(--accent-primary)',
-                        }}
-                      >
-                        {t.loadPreset}
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => onDeletePreset(pr.id)}
-                        aria-label={`${t.deletePreset} ${pr.name}`}
-                        className="rounded-md p-1 text-slate-400 hover:bg-rose-500/15 hover:text-rose-300"
-                      >
-                        <Trash2 className="h-3.5 w-3.5" />
-                      </button>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            )}
-          </div>
-        )}
       </section>
     </aside>
   );

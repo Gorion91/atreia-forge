@@ -7,6 +7,10 @@ import {
   computeLoopLength,
   extractNeededGatherResources,
 } from '../gathering';
+import {
+  decodeCraftingList,
+  encodeCraftingList,
+} from '../craftingListCodec';
 import { ALL_MAPS, buildMergedDatabase } from '../../data/database';
 import { createInitialState } from '../../storage/LocalStorageAdapter';
 import type { Recipe } from '../types';
@@ -252,5 +256,69 @@ describe('Gathering Hotspot Clustering & Loop Route Solver', () => {
     expect(opt.route).toHaveLength(4);
     expect(opt.lengthPx).toBeLessThan(naiveLen);
     expect(opt.lengthPx).toBeCloseTo(400, -1); // Clean square perimeter = 400
+  });
+});
+
+describe('Shareable Crafting List Codec (AF1:...)', () => {
+  it('encodes and decodes a Ludra raid prep list (scrolls, potions, serums, food)', () => {
+    const queue = [
+      { recipeId: 'alchemy-superior-speed-scroll-elyos', quantity: 14 },
+      { recipeId: 'alchemy-superior-courage-scroll-elyos', quantity: 14 },
+      { recipeId: 'alchemy-superior-life-potion-elyos', quantity: 30 },
+      { recipeId: 'alchemy-superior-life-serum-elyos', quantity: 15 },
+      { recipeId: 'cooking-white-dragons-beef-wellington-elyos', quantity: 15 },
+    ];
+
+    const code = encodeCraftingList({
+      name: 'Ludra Raid Prep',
+      note: '14 scroll, 30 potion, 15 serum + food',
+      faction: 'elyos',
+      queue,
+    });
+
+    expect(code.startsWith('AF1:')).toBe(true);
+
+    // Should extract cleanly even when embedded inside a Discord message
+    const decoded = decodeCraftingList(
+      `@everyone lista per Ludra di stasera: ${code} fatela prima delle 21!`,
+      recipes,
+      { targetFaction: 'elyos' }
+    );
+
+    expect(decoded.name).toBe('Ludra Raid Prep');
+    expect(decoded.note).toBe('14 scroll, 30 potion, 15 serum + food');
+    expect(decoded.missingRecipeIds).toHaveLength(0);
+    expect(decoded.entries).toHaveLength(5);
+    expect(decoded.entries[0].quantity).toBe(14);
+    expect(decoded.entries[2].quantity).toBe(30);
+    expect(decoded.entries[3].quantity).toBe(15);
+  });
+
+  it('auto-adapts faction counterparts when an Asmodian imports an Elyos list code', () => {
+    const code = encodeCraftingList({
+      name: 'Ludra Elyos',
+      faction: 'elyos',
+      queue: [
+        { recipeId: 'alchemy-superior-speed-scroll-elyos', quantity: 14 },
+        { recipeId: 'cooking-white-dragons-chopped-steak-elyos', quantity: 10 },
+      ],
+    });
+
+    const decodedAsmo = decodeCraftingList(
+      `https://atreia.local/?list=${encodeURIComponent(code)}`,
+      recipes,
+      { targetFaction: 'asmodian', adaptFaction: true }
+    );
+
+    expect(decodedAsmo.entries).toHaveLength(2);
+    expect(decodedAsmo.entries[0].recipe.id).toBe('alchemy-superior-speed-scroll-asmodian');
+    expect(decodedAsmo.entries[0].adaptedForFaction).toBe(true);
+    expect(decodedAsmo.entries[1].recipe.id).toBe('cooking-dark-dragons-chopped-steak-asmodian');
+    expect(decodedAsmo.entries[1].adaptedForFaction).toBe(true);
+  });
+
+  it('throws on invalid or corrupted list codes', () => {
+    expect(() => decodeCraftingList('not-a-valid-code', recipes)).toThrow();
+    expect(() => decodeCraftingList('AF1:%%%corrupted%%%', recipes)).toThrow();
   });
 });

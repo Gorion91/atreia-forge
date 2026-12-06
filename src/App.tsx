@@ -37,6 +37,11 @@ import { ProfileModal } from './components/ProfileModal';
 import { RecipeEditorModal } from './components/RecipeEditorModal';
 import { BackupModal } from './components/BackupModal';
 import { RecipeOverrideModal } from './components/RecipeOverrideModal';
+import { CraftingListsModal, type ListsModalTab } from './components/CraftingListsModal';
+import {
+  extractCraftingListCode,
+  type DecodedCraftingList,
+} from './domain/craftingListCodec';
 
 type ActiveTab = 'shopping' | 'tree' | 'gathering';
 
@@ -49,6 +54,11 @@ export default function App() {
   const [editorOpen, setEditorOpen] = useState(false);
   const [backupOpen, setBackupOpen] = useState(false);
   const [overrideModalRecipe, setOverrideModalRecipe] = useState<Recipe | null>(null);
+  const [listsModalState, setListsModalState] = useState<{
+    open: boolean;
+    tab: ListsModalTab;
+    importCode?: string;
+  }>({ open: false, tab: 'saved' });
   const { status: updateStatus, checkForUpdates, reloadNow } = useUpdateChecker();
 
   // Hydrate persisted state from StorageAdapter on mount
@@ -70,6 +80,22 @@ export default function App() {
     if (!hydrated) return;
     storageAdapter.save(state);
   }, [state, hydrated]);
+
+  // Detect shared crafting list link (?list=AF1:...) on mount and open import preview
+  useEffect(() => {
+    if (!hydrated) return;
+    const params = new URLSearchParams(window.location.search);
+    const listParam = params.get('list');
+    if (!listParam) return;
+    const extracted = extractCraftingListCode(listParam);
+    if (extracted) {
+      setListsModalState({ open: true, tab: 'import', importCode: extracted });
+      params.delete('list');
+      const cleanQuery = params.toString();
+      const nextUrl = `${window.location.pathname}${cleanQuery ? `?${cleanQuery}` : ''}${window.location.hash}`;
+      window.history.replaceState({}, document.title, nextUrl);
+    }
+  }, [hydrated]);
 
   const activeProfile: CharacterProfile = useMemo(() => {
     return (
@@ -154,9 +180,148 @@ export default function App() {
     updateActiveProfile((p) => ({
       ...p,
       queue: demoQueue,
+      activeListId: null,
       ownedItems: {},
       buyOverrides: {},
     }));
+  };
+
+  const handleLoadLudraDemo = () => {
+    const suffix = activeProfile.faction === 'elyos' ? 'elyos' : 'asmodian';
+    const foodId =
+      activeProfile.faction === 'elyos'
+        ? 'cooking-white-dragons-beef-wellington-elyos'
+        : 'cooking-dark-dragons-beef-wellington-asmodian';
+
+    const wanted: [string, number][] = [
+      [`alchemy-superior-speed-scroll-${suffix}`, 14],
+      [`alchemy-superior-courage-scroll-${suffix}`, 14],
+      [`alchemy-superior-benediction-scroll-${suffix}`, 14],
+      [`alchemy-superior-life-potion-${suffix}`, 30],
+      [`alchemy-superior-life-serum-${suffix}`, 15],
+      [foodId, 15],
+    ];
+
+    const availableIds = new Set(recipes.map((r) => r.id));
+    const ludraQueue: QueueEntry[] = wanted
+      .filter(([id]) => availableIds.has(id))
+      .map(([recipeId, quantity], i) => ({
+        id: `ludra-${i}-${Date.now().toString(36)}`,
+        recipeId,
+        quantity,
+      }));
+
+    const listId = `preset-ludra-${Date.now().toString(36)}`;
+    updateActiveProfile((p) => ({
+      ...p,
+      queue: ludraQueue,
+      activeListId: listId,
+      presets: [
+        {
+          id: listId,
+          name: 'Ludra Raid Prep',
+          note: '14× Scroll, 30× Potion, 15× Serum, 15× Food',
+          createdAt: new Date().toISOString(),
+          queue: ludraQueue.map((q) => ({ ...q })),
+        },
+        ...p.presets,
+      ],
+    }));
+  };
+
+  const handleSaveList = (name: string, note?: string) => {
+    const listId = `preset-${Date.now().toString(36)}`;
+    updateActiveProfile((p) => ({
+      ...p,
+      activeListId: listId,
+      presets: [
+        {
+          id: listId,
+          name,
+          note,
+          createdAt: new Date().toISOString(),
+          queue: p.queue.map((q) => ({ ...q })),
+        },
+        ...p.presets,
+      ],
+    }));
+  };
+
+  const handleUpdateActiveList = () => {
+    updateActiveProfile((p) => {
+      if (!p.activeListId) return p;
+      return {
+        ...p,
+        presets: p.presets.map((pr) =>
+          pr.id === p.activeListId
+            ? {
+                ...pr,
+                updatedAt: new Date().toISOString(),
+                queue: p.queue.map((q) => ({ ...q })),
+              }
+            : pr
+        ),
+      };
+    });
+  };
+
+  const mergeQueueEntries = (existing: QueueEntry[], incoming: { recipeId: string; quantity: number }[]) => {
+    const next = existing.map((q) => ({ ...q }));
+    for (const item of incoming) {
+      const found = next.find((q) => q.recipeId === item.recipeId);
+      if (found) found.quantity += item.quantity;
+      else {
+        next.push({
+          id: `q-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 5)}`,
+          recipeId: item.recipeId,
+          quantity: item.quantity,
+        });
+      }
+    }
+    return next;
+  };
+
+  const handleImportDecodedList = (
+    decoded: DecodedCraftingList,
+    action: 'load_and_save' | 'load_only' | 'merge'
+  ) => {
+    const newEntries: QueueEntry[] = decoded.entries.map((e, idx) => ({
+      id: `imp-${idx}-${Date.now().toString(36)}`,
+      recipeId: e.recipe.id,
+      quantity: e.quantity,
+    }));
+
+    updateActiveProfile((p) => {
+      if (action === 'merge') {
+        return {
+          ...p,
+          queue: mergeQueueEntries(p.queue, newEntries),
+        };
+      }
+      if (action === 'load_only') {
+        return {
+          ...p,
+          queue: newEntries,
+          activeListId: null,
+        };
+      }
+      const listId = `preset-${Date.now().toString(36)}`;
+      return {
+        ...p,
+        queue: newEntries,
+        activeListId: listId,
+        presets: [
+          {
+            id: listId,
+            name: decoded.name,
+            note: decoded.note,
+            createdAt: new Date().toISOString(),
+            queue: newEntries.map((q) => ({ ...q })),
+          },
+          ...p.presets,
+        ],
+      };
+    });
   };
 
   const handleUpdateProfession = (prof: Profession, level: number) => {
@@ -276,35 +441,12 @@ export default function App() {
                 queue: p.queue.filter((q) => q.id !== entryId),
               }))
             }
-            onClearQueue={() => updateActiveProfile((p) => ({ ...p, queue: [] }))}
-            onSavePreset={(name) =>
-              updateActiveProfile((p) => ({
-                ...p,
-                presets: [
-                  {
-                    id: `preset-${Date.now().toString(36)}`,
-                    name,
-                    createdAt: new Date().toISOString(),
-                    queue: p.queue.map((q) => ({ ...q })),
-                  },
-                  ...p.presets,
-                ],
-              }))
-            }
-            onLoadPreset={(presetId) =>
-              updateActiveProfile((p) => {
-                const found = p.presets.find((pr) => pr.id === presetId);
-                if (!found) return p;
-                return { ...p, queue: found.queue.map((q) => ({ ...q })) };
-              })
-            }
-            onDeletePreset={(presetId) =>
-              updateActiveProfile((p) => ({
-                ...p,
-                presets: p.presets.filter((pr) => pr.id !== presetId),
-              }))
-            }
+            onClearQueue={() => updateActiveProfile((p) => ({ ...p, queue: [], activeListId: null }))}
+            onSavePreset={(name) => handleSaveList(name)}
+            onUpdateActiveList={handleUpdateActiveList}
+            onOpenListsModal={(tab) => setListsModalState({ open: true, tab })}
             onLoadDemo={handleLoadDemo}
+            onLoadLudraDemo={handleLoadLudraDemo}
           />
         </div>
 
@@ -643,6 +785,47 @@ export default function App() {
         onClose={() => setOverrideModalRecipe(null)}
         onSave={handleSaveOverride}
         t={t}
+      />
+
+      <CraftingListsModal
+        open={listsModalState.open}
+        initialTab={listsModalState.tab}
+        initialImportCode={listsModalState.importCode}
+        onClose={() => setListsModalState((prev) => ({ ...prev, open: false, importCode: undefined }))}
+        t={t}
+        profile={activeProfile}
+        recipes={recipes}
+        onSaveList={handleSaveList}
+        onUpdateActiveList={handleUpdateActiveList}
+        onLoadList={(presetId) =>
+          updateActiveProfile((p) => {
+            const found = p.presets.find((pr) => pr.id === presetId);
+            if (!found) return p;
+            return {
+              ...p,
+              queue: found.queue.map((q) => ({ ...q })),
+              activeListId: found.id,
+            };
+          })
+        }
+        onMergeList={(presetId) =>
+          updateActiveProfile((p) => {
+            const found = p.presets.find((pr) => pr.id === presetId);
+            if (!found) return p;
+            return {
+              ...p,
+              queue: mergeQueueEntries(p.queue, found.queue),
+            };
+          })
+        }
+        onDeleteList={(presetId) =>
+          updateActiveProfile((p) => ({
+            ...p,
+            activeListId: p.activeListId === presetId ? null : p.activeListId,
+            presets: p.presets.filter((pr) => pr.id !== presetId),
+          }))
+        }
+        onImportDecoded={handleImportDecodedList}
       />
     </div>
   );

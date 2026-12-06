@@ -137,6 +137,33 @@ export interface Translations {
   updateReadyBanner: string;
   reloadNowBtn: string;
   githubAheadBanner: string;
+  listsBtn: string;
+  importCodeBtn: string;
+  shareCodeBtn: string;
+  listsModalTitle: string;
+  listsTabSaved: string;
+  listsTabImport: string;
+  listsTabShare: string;
+  activeListBadge: string;
+  updateActiveListBtn: string;
+  mergeToQueueBtn: string;
+  copyCodeBtn: string;
+  copyLinkBtn: string;
+  copiedLabel: string;
+  listNotePlaceholder: string;
+  importCodePlaceholder: string;
+  importCodeHint: string;
+  adaptFactionToggle: string;
+  importLoadAndSaveBtn: string;
+  importLoadOnlyBtn: string;
+  importMergeBtn: string;
+  invalidListCodeError: string;
+  adaptedFactionBadge: string;
+  missingRecipesWarning: string;
+  shareCodeTitle: string;
+  shareCodeHint: string;
+  shareEmptyQueueHint: string;
+  quickLudraDemoBtn: string;
 }
 
 const it: Translations = {
@@ -278,6 +305,33 @@ const it: Translations = {
   updateReadyBanner: 'Nuova versione o dati Season disponibili sul server.',
   reloadNowBtn: 'Ricarica app',
   githubAheadBanner: 'Su GitHub è disponibile un nuovo commit rispetto a questo container/deploy:',
+  listsBtn: 'Crafting List',
+  importCodeBtn: 'Importa',
+  shareCodeBtn: 'Condividi',
+  listsModalTitle: 'Crafting List & Codici Condivisibili',
+  listsTabSaved: 'Le Mie Liste',
+  listsTabImport: 'Importa Codice',
+  listsTabShare: 'Condividi Codice',
+  activeListBadge: 'Lista attiva',
+  updateActiveListBtn: 'Aggiorna salvata',
+  mergeToQueueBtn: '+ Unisci',
+  copyCodeBtn: 'Copia Codice',
+  copyLinkBtn: 'Copia Link',
+  copiedLabel: 'Copiato!',
+  listNotePlaceholder: 'Nota opzionale (es. Raid Ludra stasera)...',
+  importCodePlaceholder: 'Incolla qui un codice AF1:... (anche copiando l\'intero messaggio Discord o un link)...',
+  importCodeHint: 'Puoi incollare il codice AF1:..., un link diretto o l\'intero messaggio di Discord: il codice viene estratto automaticamente.',
+  adaptFactionToggle: 'Adatta automaticamente le ricette alla mia fazione (Elyos / Asmodian)',
+  importLoadAndSaveBtn: 'Carica e Salva',
+  importLoadOnlyBtn: 'Solo Carica',
+  importMergeBtn: '+ Unisci alla Coda',
+  invalidListCodeError: 'Codice non riconosciuto. Verifica che inizi con AF1: e sia completo.',
+  adaptedFactionBadge: 'Adattata fazione',
+  missingRecipesWarning: 'Alcune ricette del codice non sono presenti nel database attuale:',
+  shareCodeTitle: 'Condividi la coda con la gilda',
+  shareCodeHint: 'Incolla il codice AF1:... su Discord o manda il link diretto: ogni gildano vedrà i materiali calcolati sui propri livelli professione e sul proprio inventario.',
+  shareEmptyQueueHint: 'Aggiungi almeno una ricetta alla coda prima di generare un codice da condividere.',
+  quickLudraDemoBtn: 'Esempio Ludra (Scroll + Potion + Serum + Food)',
 };
 
 const en: Translations = {
@@ -419,6 +473,33 @@ const en: Translations = {
   updateReadyBanner: 'A newer build or game dataset is live on the server.',
   reloadNowBtn: 'Reload app',
   githubAheadBanner: 'A newer commit is available on GitHub compared to this build:',
+  listsBtn: 'Crafting Lists',
+  importCodeBtn: 'Import',
+  shareCodeBtn: 'Share',
+  listsModalTitle: 'Crafting Lists & Share Codes',
+  listsTabSaved: 'Saved Lists',
+  listsTabImport: 'Import Code',
+  listsTabShare: 'Share Code',
+  activeListBadge: 'Active list',
+  updateActiveListBtn: 'Update saved',
+  mergeToQueueBtn: '+ Merge',
+  copyCodeBtn: 'Copy Code',
+  copyLinkBtn: 'Copy Link',
+  copiedLabel: 'Copied!',
+  listNotePlaceholder: 'Optional note (e.g. Ludra raid prep)...',
+  importCodePlaceholder: 'Paste an AF1:... code here (even a full Discord message or share URL)...',
+  importCodeHint: 'Paste an AF1:... code, a share link, or a whole Discord message — the code is extracted automatically.',
+  adaptFactionToggle: 'Auto-adapt faction recipes to my faction (Elyos / Asmodian)',
+  importLoadAndSaveBtn: 'Load & Save',
+  importLoadOnlyBtn: 'Load Only',
+  importMergeBtn: '+ Merge into Queue',
+  invalidListCodeError: 'Unrecognized code. Make sure it starts with AF1: and was copied completely.',
+  adaptedFactionBadge: 'Faction adapted',
+  missingRecipesWarning: 'Some recipes in this code were not found in the current database:',
+  shareCodeTitle: 'Share this queue with your guild',
+  shareCodeHint: 'Paste the AF1:... code on Discord or send the direct link: each guildmate gets materials tailored to their own profession levels and inventory.',
+  shareEmptyQueueHint: 'Add at least one recipe to your queue before generating a share code.',
+  quickLudraDemoBtn: 'Ludra Prep Demo (Scrolls + Potions + Serums + Food)',
 };
 
 export const TRANSLATIONS: Record<Language, Translations> = { it, en };
