@@ -23,10 +23,11 @@ services:
       retries: 3
 
   # Optional zero-touch auto-updater: ONLY watches containers with watchtower.enable=true
+  # Uses nickfedor/watchtower (actively maintained fork supporting Docker Engine API >= 1.40+)
   # Activate with: docker compose --profile autoupdate up -d
   watchtower:
     profiles: ["autoupdate"]
-    image: containrrr/watchtower:latest
+    image: nickfedor/watchtower:latest
     container_name: atreia-forge-watchtower
     restart: unless-stopped
     volumes:
