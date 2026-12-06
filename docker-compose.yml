@@ -1,0 +1,37 @@
+services:
+  atreia-forge:
+    # Mode A (local git pull build): `docker compose up -d --build`
+    # Mode B (auto-pull from GitHub Container Registry): set IMAGE_NAME in .env and run:
+    #   `docker compose --profile autoupdate up -d`
+    image: ${IMAGE_NAME:-atreia-forge:local}
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        VITE_GIT_SHA: ${VITE_GIT_SHA:-local}
+        VITE_GITHUB_REPO: ${VITE_GITHUB_REPO:-}
+    container_name: atreia-forge
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-8080}:80"
+    labels:
+      - "com.centurylinklabs.watchtower.enable=true"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1/healthz"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+
+  # Optional zero-touch auto-updater: ONLY watches containers with watchtower.enable=true
+  # Activate with: docker compose --profile autoupdate up -d
+  watchtower:
+    profiles: ["autoupdate"]
+    image: containrrr/watchtower:latest
+    container_name: atreia-forge-watchtower
+    restart: unless-stopped
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      WATCHTOWER_LABEL_ENABLE: "true"
+      WATCHTOWER_CLEANUP: "true"
+      WATCHTOWER_POLL_INTERVAL: "${WATCHTOWER_INTERVAL:-3600}"

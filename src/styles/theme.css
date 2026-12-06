@@ -1,0 +1,383 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+
+  /* Core Aether Obsidian palette */
+  --bg-canvas: #070b14;
+  --bg-surface: #0e1424;
+  --bg-elevated: #141c31;
+  --bg-input: #0a0f1d;
+  --border-subtle: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(148, 163, 184, 0.34);
+
+  /* High-contrast readable text (WCAG AA/AAA on dark obsidian) */
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  /* Default faction accent: Elyos (Celestial Gold + Aether Cyan) */
+  --accent-primary: #e5b964;
+  --accent-secondary: #38bdf8;
+  --accent-soft: color-mix(in oklab, var(--accent-primary) 16%, transparent);
+  --accent-secondary-soft: color-mix(in oklab, var(--accent-secondary) 16%, transparent);
+  --accent-border: color-mix(in oklab, var(--accent-primary) 42%, transparent);
+  --accent-glow: rgba(229, 185, 100, 0.16);
+  --halo-primary: rgba(56, 189, 248, 0.12);
+  --halo-secondary: rgba(229, 185, 100, 0.11);
+
+  /* Authentic AION 2 Item Rarities */
+  --rarity-common: #cbd5e1;
+  --rarity-rare: #4ade80;
+  --rarity-epic: #60a5fa;
+  --rarity-unique: #fbbf24;
+  --rarity-heroic: #fb923c;
+
+  /* Source semantic colors */
+  --src-gather: #34d399;
+  --src-vendor: #fbbf24;
+  --src-drop: #c084fc;
+  --src-bought: #38bdf8;
+
+  /* Scrollbars & native controls */
+  --scrollbar-track: #0b101d;
+  --scrollbar-thumb: #334155;
+  accent-color: var(--accent-primary);
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+html[data-faction="asmodian"] {
+  --accent-primary: #c084fc;
+  --accent-secondary: #f43f5e;
+  --accent-soft: color-mix(in oklab, var(--accent-primary) 18%, transparent);
+  --accent-secondary-soft: color-mix(in oklab, var(--accent-secondary) 16%, transparent);
+  --accent-border: color-mix(in oklab, var(--accent-primary) 45%, transparent);
+  --accent-glow: rgba(192, 132, 252, 0.18);
+  --halo-primary: rgba(168, 85, 247, 0.15);
+  --halo-secondary: rgba(244, 63, 94, 0.11);
+  accent-color: var(--accent-primary);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: var(--bg-canvas);
+  background-image:
+    radial-gradient(ellipse 68% 45% at 88% -8%, var(--halo-primary), transparent 65%),
+    radial-gradient(ellipse 55% 40% at 12% 0%, var(--halo-secondary), transparent 60%);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom scrollbar fallback for WebKit browsers without scrollbar-color */
+@supports not (scrollbar-color: auto) {
+  *::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  *::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+  *::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 999px;
+  }
+}
+
+/* Surface cards */
+.aether-panel {
+  background: linear-gradient(
+    180deg,
+    color-mix(in oklab, var(--bg-elevated) 86%, transparent),
+    color-mix(in oklab, var(--bg-surface) 94%, transparent)
+  );
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.aether-panel-accent {
+  border-color: var(--accent-border);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.38), 0 0 24px var(--accent-glow);
+}
+
+/* Focus rings (WCAG 1.4.11 >= 3:1 contrast) */
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+/* Accessible Tabs (Modern Web Guidance: real border-block-end indicator, zero layout shift) */
+.aether-tablist {
+  display: flex;
+  gap: 0.25rem;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--border-subtle);
+  scrollbar-width: none;
+}
+
+.aether-tab {
+  position: relative;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 150ms ease;
+}
+
+.aether-tab:hover {
+  color: var(--text-primary);
+}
+
+.aether-tab[aria-selected="true"] {
+  color: var(--accent-primary);
+}
+
+.aether-tab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 3px solid var(--accent-primary);
+}
+
+/* Accessible Switch control */
+.aether-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.aether-switch input[type="checkbox"] {
+  appearance: none;
+  position: relative;
+  width: 2.35rem;
+  height: 1.3rem;
+  border-radius: 999px;
+  background: #1e293b;
+  border: 1px solid var(--border-strong);
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease;
+  flex-shrink: 0;
+}
+
+.aether-switch input[type="checkbox"]::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 0.92rem;
+  height: 0.92rem;
+  border-radius: 999px;
+  background: #cbd5e1;
+  transition: transform 150ms ease, background-color 150ms ease;
+}
+
+.aether-switch input[type="checkbox"]:checked {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+}
+
+.aether-switch input[type="checkbox"]:checked::after {
+  transform: translateX(1.02rem);
+  background: #070b14;
+}
+
+/* Native Modal Dialog (Modern Web Guidance) */
+dialog.aether-dialog {
+  margin: auto;
+  padding: 0;
+  width: min(92vw, 680px);
+  max-height: min(88dvh, 840px);
+  border: 1px solid var(--accent-border);
+  border-radius: 16px;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.72), 0 0 40px var(--accent-glow);
+}
+
+dialog.aether-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+dialog.aether-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.aether-dialog::backdrop {
+  background: rgba(4, 7, 15, 0.76);
+  backdrop-filter: blur(6px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Responsive Semantic Table (Modern Web Guidance: sticky headers + @container stacked cards) */
+.aether-table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  max-block-size: min(64vh, 660px);
+  container-type: inline-size;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-input);
+}
+
+.aether-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.85rem;
+}
+
+.aether-table thead th {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+  background: #11182c;
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 0.62rem 0.55rem;
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.aether-table tbody tr {
+  transition: background-color 120ms ease;
+}
+
+.aether-table tbody tr:hover {
+  background: rgba(148, 163, 184, 0.06);
+}
+
+.aether-table tbody th,
+.aether-table tbody td {
+  padding: 0.55rem 0.55rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.09);
+  vertical-align: middle;
+}
+
+.aether-table tbody th {
+  text-align: left;
+  font-weight: 500;
+}
+
+.aether-table .col-active-mode {
+  background: var(--accent-soft);
+  color: var(--accent-primary);
+  font-weight: 700;
+}
+
+@container (width < 580px) {
+  .aether-table,
+  .aether-table thead,
+  .aether-table tbody,
+  .aether-table tr,
+  .aether-table th,
+  .aether-table td {
+    display: block;
+  }
+
+  .aether-table thead {
+    display: none;
+  }
+
+  .aether-table tbody tr {
+    margin: 0.55rem;
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    background: var(--bg-surface);
+    overflow: hidden;
+  }
+
+  .aether-table tbody th {
+    background: #121a2e;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .aether-table tbody td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .aether-table tbody td[data-label]::before {
+    content: attr(data-label);
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+}
+
+/* Rarity color classes */
+.rarity-Common { color: var(--rarity-common); }
+.rarity-Rare { color: var(--rarity-rare); }
+.rarity-Epic { color: var(--rarity-epic); }
+.rarity-Unique { color: var(--rarity-unique); }
+.rarity-Heroic { color: var(--rarity-heroic); }
+
+.rarity-dot-Common { background: var(--rarity-common); }
+.rarity-dot-Rare { background: var(--rarity-rare); }
+.rarity-dot-Epic { background: var(--rarity-epic); }
+.rarity-dot-Unique { background: var(--rarity-unique); }
+.rarity-dot-Heroic { background: var(--rarity-heroic); }
+
+/* Animated loop stroke on the gathering map */
+@keyframes routeDash {
+  to {
+    stroke-dashoffset: -44;
+  }
+}
+
+.route-animated {
+  animation: routeDash 1.6s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .route-animated {
+    animation: none;
+  }
+}
+
+/* Forced Colors Mode support (WCAG / High Contrast Windows) */
+@media (forced-colors: active) {
+  .aether-panel,
+  .aether-table-wrapper,
+  dialog.aether-dialog {
+    border: 1px solid CanvasText;
+    box-shadow: none;
+  }
+  .aether-tab[aria-selected="true"]::after {
+    border-block-end: 3px solid Highlight;
+  }
+}

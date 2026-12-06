@@ -1,0 +1,72 @@
+name: Sync AION 2 Global Data (Shugo.GG)
+
+on:
+  # Manual 1-click run from GitHub Actions tab (ideal on Season 2 launch, Dec 16!)
+  workflow_dispatch:
+    inputs:
+      skip_tiles:
+        description: 'Skip re-downloading map tiles (faster)'
+        required: false
+        default: true
+        type: boolean
+  # Weekly check every Thursday 06:00 UTC (after Wednesday patch notes)
+  schedule:
+    - cron: '0 6 * * 4'
+
+permissions:
+  contents: write
+  packages: write
+
+jobs:
+  sync-data:
+    name: Sync Global Recipes & Maps
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run sync-data script
+        run: |
+          if [ "${{ inputs.skip_tiles }}" = "true" ]; then
+            node scripts/sync-data.mjs --skip-tiles
+          else
+            node scripts/sync-data.mjs
+          fi
+
+      - name: Verify unit tests with synced data
+        run: npm test
+
+      - name: Commit updated game data if changed
+        id: commit
+        run: |
+          if git diff --quiet src/data/recipes.json src/data/items.json src/data/maps public/map_tiles; then
+            echo "No recipe or map changes detected."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data public/map_tiles
+          git commit -m "chore(data): sync AION 2 Global recipes & map data ($(date -u +%Y-%m-%d))"
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  # Automatically rebuild GHCR Docker image & Firebase Hosting if new game data was committed
+  publish-after-sync:
+    needs: sync-data
+    if: needs.sync-data.outputs.changed == 'true'
+    uses: ./.github/workflows/ci-cd.yml
+    secrets: inherit

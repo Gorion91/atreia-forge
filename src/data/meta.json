@@ -1,0 +1,44 @@
+{
+  "version": "Global Season 1",
+  "syncedAt": "2026-12-06T12:57:24.877Z",
+  "recipeCount": 513,
+  "itemCount": 530,
+  "maps": [
+    {
+      "key": "verteron",
+      "name": "Verteron",
+      "faction": "elyos",
+      "isAbyss": false,
+      "resourceCount": 13,
+      "nodeCount": 2733
+    },
+    {
+      "key": "altgard",
+      "name": "Altgard",
+      "faction": "asmodian",
+      "isAbyss": false,
+      "resourceCount": 13,
+      "nodeCount": 2692
+    },
+    {
+      "key": "reshanta-lower",
+      "name": "Lower Reshanta",
+      "faction": "both",
+      "isAbyss": true,
+      "resourceCount": 1,
+      "nodeCount": 240
+    }
+  ],
+  "credits": [
+    {
+      "name": "Shugo.GG",
+      "url": "https://shugo.gg",
+      "note": "Crafting recipes, mastery, success rates & map data"
+    },
+    {
+      "name": "Noragiri/daeva_radar",
+      "url": "https://github.com/Noragiri/daeva_radar",
+      "note": "Indexed map markers, teleports & tiles"
+    }
+  ]
+}
