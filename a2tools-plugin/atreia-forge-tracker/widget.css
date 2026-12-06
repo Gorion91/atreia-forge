@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #f1f5f9;
+  user-select: none;
+}
+
+.hud-card {
+  margin: 4px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(9, 13, 25, 0.86);
+  border: 1px solid color-mix(in srgb, var(--a2-accent, #e5b964) 45%, transparent);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.55);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  cursor: grab;
+}
+
+body.locked .hud-card {
+  cursor: default;
+}
+
+.hud-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.hud-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--a2-accent, #e5b964);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hud-meta {
+  font-family: ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  color: #cbd5e1;
+}
+
+.hud-scope {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #94a3b8;
+}
+
+.hud-ready {
+  padding: 3px 6px;
+  border-radius: 5px;
+  background: rgba(16, 185, 129, 0.22);
+  border: 1px solid rgba(52, 211, 153, 0.5);
+  color: #6ee7b7;
+  font-size: 10px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.hud-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hud-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hud-row-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+}
+
+.hud-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #f1f5f9;
+}
+
+.hud-row.done .hud-name {
+  color: #6ee7b7;
+}
+
+.hud-num {
+  font-family: ui-monospace, monospace;
+  font-weight: 700;
+  font-size: 10px;
+  color: #e2e8f0;
+  white-space: nowrap;
+}
+
+.hud-bar {
+  height: 3px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.22);
+  overflow: hidden;
+}
+
+.hud-bar > i {
+  display: block;
+  height: 100%;
+  background: var(--a2-accent, #e5b964);
+}
+
+.hud-row.src-gather .hud-bar > i {
+  background: #34d399;
+}
+
+.hud-row.src-drop .hud-bar > i {
+  background: #c084fc;
+}
+
+.hud-row.src-vendor .hud-bar > i {
+  background: #fbbf24;
+}

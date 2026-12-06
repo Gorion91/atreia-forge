@@ -164,6 +164,23 @@ export interface Translations {
   shareCodeHint: string;
   shareEmptyQueueHint: string;
   quickLudraDemoBtn: string;
+  a2tBtn: string;
+  a2tModalTitle: string;
+  a2tModalSubtitle: string;
+  a2tTabExport: string;
+  a2tTabImport: string;
+  a2tTabSetup: string;
+  a2tExportHint: string;
+  a2tUseGrossLabel: string;
+  a2tNoTargets: string;
+  a2tTargetsReady: string;
+  a2tCopyTargetBtn: string;
+  a2tImportHint: string;
+  a2tImportPlaceholder: string;
+  a2tInvalidInvError: string;
+  a2tApplyReplaceBtn: string;
+  a2tApplyMergeBtn: string;
+  a2tSetupIntro: string;
 }
 
 const it: Translations = {
@@ -332,6 +349,23 @@ const it: Translations = {
   shareCodeHint: 'Incolla il codice AF1:... su Discord o manda il link diretto: ogni gildano vedrà i materiali calcolati sui propri livelli professione e sul proprio inventario.',
   shareEmptyQueueHint: 'Aggiungi almeno una ricetta alla coda prima di generare un codice da condividere.',
   quickLudraDemoBtn: 'Esempio Ludra (Scroll + Potion + Serum + Food)',
+  a2tBtn: 'A2Tools Sync',
+  a2tModalTitle: 'A2Tools DPS Meter — Companion Sync',
+  a2tModalSubtitle: 'Esporta i target (Gather & Drop) al widget HUD in-game o importa Borsa/Storage',
+  a2tTabExport: 'Invia ad A2Tools (AFT1)',
+  a2tTabImport: 'Importa Inventario (AFI1)',
+  a2tTabSetup: 'Installazione Plugin',
+  a2tExportHint: 'Genera il codice AFT1:... con gli ID numerici di gioco per tracciare in tempo reale Borsa, Storage, Gathering e Drop in Abisso dentro A2Tools.',
+  a2tUseGrossLabel: 'Ex-Novo (ignora "In Borsa")',
+  a2tNoTargets: 'Nessun materiale corrisponde ai filtri selezionati (aggiungi prima ricette alla coda).',
+  a2tTargetsReady: 'materiali da tracciare',
+  a2tCopyTargetBtn: 'Copia Codice AFT1 per A2Tools',
+  a2tImportHint: 'Nel plugin A2Tools clicca "Copy Inventory (AFI1)" e incolla qui il codice: compilerà automaticamente "In Borsa" e aggiornerà la mappa di gathering.',
+  a2tImportPlaceholder: 'Incolla qui il codice AFI1:... copiato dal plugin A2Tools...',
+  a2tInvalidInvError: 'Codice AFI1:... non valido o incompleto.',
+  a2tApplyReplaceBtn: 'Sostituisci "In Borsa"',
+  a2tApplyMergeBtn: 'Unisci a "In Borsa"',
+  a2tSetupIntro: 'Il plugin gira interamente nella sandbox sicura di A2Tools (zero chiamate di rete, zero modifiche al client) usando le API ufficiali events:inventory, events:loot e widgets.',
 };
 
 const en: Translations = {
@@ -500,6 +534,23 @@ const en: Translations = {
   shareCodeHint: 'Paste the AF1:... code on Discord or send the direct link: each guildmate gets materials tailored to their own profession levels and inventory.',
   shareEmptyQueueHint: 'Add at least one recipe to your queue before generating a share code.',
   quickLudraDemoBtn: 'Ludra Prep Demo (Scrolls + Potions + Serums + Food)',
+  a2tBtn: 'A2Tools Sync',
+  a2tModalTitle: 'A2Tools DPS Meter — Companion Sync',
+  a2tModalSubtitle: 'Send Gather & Drop targets to the in-game HUD overlay or import Bag/Storage counts',
+  a2tTabExport: 'Send to A2Tools (AFT1)',
+  a2tTabImport: 'Import Inventory (AFI1)',
+  a2tTabSetup: 'Plugin Setup',
+  a2tExportHint: 'Generates an AFT1:... code with official game item IDs to track Bag, Storage, Gathering, and Abyss drops live inside A2Tools.',
+  a2tUseGrossLabel: 'Fresh Run (ignore Owned)',
+  a2tNoTargets: 'No materials match the active filters (queue at least one recipe first).',
+  a2tTargetsReady: 'materials to track',
+  a2tCopyTargetBtn: 'Copy AFT1 Code for A2Tools',
+  a2tImportHint: 'Click "Copy Inventory (AFI1)" inside the A2Tools plugin and paste it here to auto-fill Owned quantities and update the gathering map.',
+  a2tImportPlaceholder: 'Paste the AFI1:... code copied from the A2Tools plugin...',
+  a2tInvalidInvError: 'Invalid or incomplete AFI1:... code.',
+  a2tApplyReplaceBtn: 'Replace "Owned"',
+  a2tApplyMergeBtn: 'Merge into "Owned"',
+  a2tSetupIntro: 'The plugin runs inside A2Tools official zero-network sandbox using events:inventory, events:loot, and widgets.',
 };
 
 export const TRANSLATIONS: Record<Language, Translations> = { it, en };

@@ -1,8 +1,9 @@
 {
   "version": "Global Season 1",
-  "syncedAt": "2026-12-06T12:57:24.877Z",
+  "syncedAt": "2026-12-06T15:12:47.950Z",
   "recipeCount": 513,
   "itemCount": 530,
+  "mappedGameIdCount": 519,
   "maps": [
     {
       "key": "verteron",
@@ -39,6 +40,11 @@
       "name": "Noragiri/daeva_radar",
       "url": "https://github.com/Noragiri/daeva_radar",
       "note": "Indexed map markers, teleports & tiles"
+    },
+    {
+      "name": "StevenMacchia/kinah-ledger",
+      "url": "https://github.com/StevenMacchia/kinah-ledger",
+      "note": "Official numeric item IDs & NPC vendor prices"
     }
   ]
 }

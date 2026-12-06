@@ -1,5 +1,6 @@
 import {
   Anvil,
+  Cpu,
   Download,
   Flame,
   Globe,
@@ -27,6 +28,7 @@ interface TopBarProps {
   onOpenProfiles: () => void;
   onOpenRecipeEditor: () => void;
   onOpenBackup: () => void;
+  onOpenA2Tools: () => void;
 }
 
 export function TopBar({
@@ -44,6 +46,7 @@ export function TopBar({
   onOpenProfiles,
   onOpenRecipeEditor,
   onOpenBackup,
+  onOpenA2Tools,
 }: TopBarProps) {
   const avgProf = Math.round(
     Object.values(activeProfile.professions).reduce((s, v) => s + v, 0) / 5
@@ -138,10 +141,10 @@ export function TopBar({
             <button
               type="button"
               onClick={onOpenProfiles}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700/70 bg-slate-900/75 px-3 py-1.5 text-xs font-semibold text-slate-200 transition hover:border-slate-500 hover:bg-slate-800/80"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700/70 bg-slate-900/75 px-2.5 py-1.5 text-xs font-semibold text-slate-200 transition hover:border-slate-500 hover:bg-slate-800/80"
             >
               <Swords className="h-3.5 w-3.5" style={{ color: 'var(--accent-primary)' }} aria-hidden="true" />
-              <span>{t.professionsBtn}</span>
+              <span className="hidden xl:inline">{t.professionsBtn}</span>
               <span className="font-mono-num rounded bg-slate-800 px-1.5 py-0.5 text-[10px] text-slate-300">
                 Ø {avgProf}
               </span>
@@ -150,10 +153,11 @@ export function TopBar({
             <button
               type="button"
               onClick={onOpenRecipeEditor}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700/70 bg-slate-900/75 px-3 py-1.5 text-xs font-semibold text-slate-200 transition hover:border-slate-500 hover:bg-slate-800/80"
+              title={t.recipesEditorBtn}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700/70 bg-slate-900/75 px-2.5 py-1.5 text-xs font-semibold text-slate-200 transition hover:border-slate-500 hover:bg-slate-800/80"
             >
               <SlidersHorizontal className="h-3.5 w-3.5 text-slate-400" aria-hidden="true" />
-              <span>{t.recipesEditorBtn}</span>
+              <span className="hidden 2xl:inline">{t.recipesEditorBtn}</span>
               {(overrideCount > 0 || customRecipeCount > 0) && (
                 <span
                   className="font-mono-num rounded-full px-1.5 py-0.5 text-[10px] font-bold"
@@ -166,12 +170,27 @@ export function TopBar({
 
             <button
               type="button"
+              onClick={onOpenA2Tools}
+              className="inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition"
+              style={{
+                borderColor: 'var(--accent-border)',
+                background: 'var(--accent-soft)',
+                color: 'var(--accent-primary)',
+              }}
+              title={t.a2tModalSubtitle}
+            >
+              <Cpu className="h-3.5 w-3.5" aria-hidden="true" />
+              <span className="hidden md:inline">{t.a2tBtn}</span>
+            </button>
+
+            <button
+              type="button"
               onClick={onOpenBackup}
               className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700/70 bg-slate-900/75 px-2.5 py-1.5 text-xs font-semibold text-slate-200 transition hover:border-slate-500 hover:bg-slate-800/80"
               title={t.backupBtn}
             >
               <Download className="h-3.5 w-3.5 text-slate-400" aria-hidden="true" />
-              <span className="hidden sm:inline">{t.backupBtn}</span>
+              <span className="hidden 2xl:inline">{t.backupBtn}</span>
             </button>
 
             <button

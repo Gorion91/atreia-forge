@@ -14,6 +14,7 @@ Calcolatore di crafting e pianificatore di raccolta multi-risorsa costruito su m
 * **Albero Ricorsivo & Inventario:** espansione automatica dei passaggi intermedi, input *"In Borsa"* che sottrae materiali e aggiorna la mappa, e toggle **Crafta / Compra** su ogni semilavorato.
 * **Sourcing & Kinah:** distinzione chiara tra *Gather*, *Vendor NPC*, *Drop/Dungeon* e semilavorati comprati, con costo NPC automatico e vista opzionale prezzi d'asta in Kinah.
 * **Mappa Interattiva & Percorso Gathering (Hotspot + Loop):** clustering multi-risorsa sulle coordinate reali (Verteron per Elyos, Altgard per Asmodian, Lower Reshanta per Abyss), classifica aree vicine ai teletrasporti/landmark e generazione automatica del **percorso ad anello ottimizzato (2-opt)** con tile WebP 100% locali.
+* **Plugin Companion per A2Tools DPS Meter (`a2tools-plugin/atreia-forge-tracker/`):** traccia in tempo reale Borsa, Magazzino PG, Server Storage, Gathering e Drop in Abisso (es. *Soft Balaur Meat*) con overlay HUD sopra il gioco, modalità *Bag+Storage / Solo Bag / Ex-Novo da 0*, avvisi di quota raggiunta e sincronizzazione bidirezionale (`AFT1` / `AFI1`) con la web app.
 * **Auto-allineamento GitHub (Docker + Firebase):** `/version.json` generato ad ogni build con banner in-app *"Nuova versione disponibile — Ricarica app"* + pulsante *"Controlla aggiornamenti"* nel footer.
 
 ---

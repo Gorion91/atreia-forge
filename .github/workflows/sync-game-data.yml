@@ -52,14 +52,14 @@ jobs:
       - name: Commit updated game data if changed
         id: commit
         run: |
-          if git diff --quiet src/data/recipes.json src/data/items.json src/data/maps public/map_tiles; then
+          if git diff --quiet src/data/recipes.json src/data/items.json src/data/maps public/map_tiles a2tools-plugin; then
             echo "No recipe or map changes detected."
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data public/map_tiles
+          git add src/data public/map_tiles a2tools-plugin
           git commit -m "chore(data): sync AION 2 Global recipes & map data ($(date -u +%Y-%m-%d))"
           git push origin HEAD:main
           echo "changed=true" >> "$GITHUB_OUTPUT"

@@ -67,6 +67,7 @@ export interface ItemInfo {
   gatherMaps: string[];
   npcPrice: number | null;
   faction: RecipeFaction;
+  gameItemIds: number[];
 }
 
 export interface RecipeOverride {

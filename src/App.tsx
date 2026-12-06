@@ -38,6 +38,7 @@ import { RecipeEditorModal } from './components/RecipeEditorModal';
 import { BackupModal } from './components/BackupModal';
 import { RecipeOverrideModal } from './components/RecipeOverrideModal';
 import { CraftingListsModal, type ListsModalTab } from './components/CraftingListsModal';
+import { A2ToolsSyncModal } from './components/A2ToolsSyncModal';
 import {
   extractCraftingListCode,
   type DecodedCraftingList,
@@ -53,6 +54,7 @@ export default function App() {
   const [profilesOpen, setProfilesOpen] = useState(false);
   const [editorOpen, setEditorOpen] = useState(false);
   const [backupOpen, setBackupOpen] = useState(false);
+  const [a2ToolsOpen, setA2ToolsOpen] = useState(false);
   const [overrideModalRecipe, setOverrideModalRecipe] = useState<Recipe | null>(null);
   const [listsModalState, setListsModalState] = useState<{
     open: boolean;
@@ -380,6 +382,7 @@ export default function App() {
         onOpenProfiles={() => setProfilesOpen(true)}
         onOpenRecipeEditor={() => setEditorOpen(true)}
         onOpenBackup={() => setBackupOpen(true)}
+        onOpenA2Tools={() => setA2ToolsOpen(true)}
       />
 
       {/* Update Banner (Docker Watchtower / Firebase Hosting / GitHub) */}
@@ -826,6 +829,25 @@ export default function App() {
           }))
         }
         onImportDecoded={handleImportDecodedList}
+      />
+
+      <A2ToolsSyncModal
+        open={a2ToolsOpen}
+        onClose={() => setA2ToolsOpen(false)}
+        t={t}
+        activeListName={
+          activeProfile.presets.find((pr) => pr.id === activeProfile.activeListId)?.name ||
+          'Atreia Forge'
+        }
+        estimateMode={mode}
+        result={calculation}
+        itemsById={itemsById}
+        onApplyOwnedMap={(ownedMap, replaceAll) =>
+          updateActiveProfile((p) => ({
+            ...p,
+            ownedItems: replaceAll ? ownedMap : { ...p.ownedItems, ...ownedMap },
+          }))
+        }
       />
     </div>
   );

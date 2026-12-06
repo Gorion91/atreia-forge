@@ -7,8 +7,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 150,
-    "faction": "both"
+    "npcPrice": 880,
+    "faction": "both",
+    "gameItemIds": [
+      630554007
+    ]
   },
   {
     "id": "abrasive-bound",
@@ -18,8 +21,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 180,
-    "faction": "both"
+    "npcPrice": 400,
+    "faction": "both",
+    "gameItemIds": [
+      630542001
+    ]
   },
   {
     "id": "altgard-pepper-bound",
@@ -29,8 +35,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 100,
-    "faction": "asmodian"
+    "npcPrice": 880,
+    "faction": "asmodian",
+    "gameItemIds": [
+      630554011
+    ]
   },
   {
     "id": "aria",
@@ -43,7 +52,11 @@
       "verteron"
     ],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      610670041,
+      630670001
+    ]
   },
   {
     "id": "artisans-asvata-bow",
@@ -54,7 +67,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110440015
+    ]
   },
   {
     "id": "artisans-asvata-staff",
@@ -65,7 +81,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110840015
+    ]
   },
   {
     "id": "artisans-conide-pasta",
@@ -76,7 +95,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      510716022,
+      530716046
+    ]
   },
   {
     "id": "artisans-curry-meat-stirfry",
@@ -87,7 +110,17 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      510716007,
+      510716019,
+      530716031,
+      530716043,
+      530716055,
+      530736005,
+      530736011,
+      560716007
+    ]
   },
   {
     "id": "artisans-diamond-earrings",
@@ -98,7 +131,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310240013,
+      310240015
+    ]
   },
   {
     "id": "artisans-fruit-salad",
@@ -109,7 +146,15 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      510716008,
+      510716020,
+      530716032,
+      530716044,
+      530716056,
+      560716008
+    ]
   },
   {
     "id": "artisans-grilled-cypri",
@@ -120,7 +165,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      510716012,
+      530716036
+    ]
   },
   {
     "id": "artisans-grilled-pujery",
@@ -131,7 +180,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      510716024,
+      530716048
+    ]
   },
   {
     "id": "artisans-inina-pasta",
@@ -142,7 +195,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      510716010,
+      530716034
+    ]
   },
   {
     "id": "artisans-kukuru-fried-meat",
@@ -153,7 +210,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      510716011,
+      530716035,
+      530736006
+    ]
   },
   {
     "id": "artisans-ohkra-fried-meat",
@@ -164,7 +226,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      510716023,
+      530716047,
+      530736012
+    ]
   },
   {
     "id": "artisans-orichalcum-boots",
@@ -175,7 +242,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210640013,
+      210640015
+    ]
   },
   {
     "id": "artisans-orichalcum-breastplate",
@@ -186,7 +257,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210140013,
+      210140015
+    ]
   },
   {
     "id": "artisans-orichalcum-cloak",
@@ -197,7 +272,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210740013,
+      210740015
+    ]
   },
   {
     "id": "artisans-orichalcum-dagger",
@@ -208,7 +287,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110340013,
+      110340015
+    ]
   },
   {
     "id": "artisans-orichalcum-gloves",
@@ -219,7 +302,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210540013,
+      210540015
+    ]
   },
   {
     "id": "artisans-orichalcum-greatsword",
@@ -230,7 +317,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110140013,
+      110140015
+    ]
   },
   {
     "id": "artisans-orichalcum-greaves",
@@ -241,7 +332,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210240013,
+      210240015
+    ]
   },
   {
     "id": "artisans-orichalcum-guard",
@@ -252,7 +347,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      115040013,
+      115040015
+    ]
   },
   {
     "id": "artisans-orichalcum-helm",
@@ -263,7 +362,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210340013,
+      210340015
+    ]
   },
   {
     "id": "artisans-orichalcum-longsword",
@@ -274,7 +377,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110240013,
+      110240015
+    ]
   },
   {
     "id": "artisans-orichalcum-mace",
@@ -285,7 +392,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110740013,
+      110740015
+    ]
   },
   {
     "id": "artisans-orichalcum-pauldrons",
@@ -296,7 +407,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210440013,
+      210440015
+    ]
   },
   {
     "id": "artisans-refining-stone",
@@ -307,7 +422,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610530008,
+      630530003,
+      660530003
+    ]
   },
   {
     "id": "artisans-ruby-necklace",
@@ -318,7 +438,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310140013,
+      310140015
+    ]
   },
   {
     "id": "artisans-sapphire-ring",
@@ -329,7 +453,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310340013,
+      310340015
+    ]
   },
   {
     "id": "artisans-splendent-asvata-bow",
@@ -340,7 +468,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110430014,
+      110430093
+    ]
   },
   {
     "id": "artisans-splendent-asvata-staff",
@@ -351,7 +483,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110830014,
+      110830093
+    ]
   },
   {
     "id": "artisans-splendent-diamond-earrings",
@@ -362,7 +498,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310230013,
+      310230014,
+      310230109,
+      310230110
+    ]
   },
   {
     "id": "artisans-splendent-orichalcum-boots",
@@ -373,7 +515,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210630013,
+      210630014,
+      210630105,
+      210630106
+    ]
   },
   {
     "id": "artisans-splendent-orichalcum-breastplate",
@@ -384,7 +532,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210130013,
+      210130014,
+      210130106,
+      210130107
+    ]
   },
   {
     "id": "artisans-splendent-orichalcum-cloak",
@@ -395,7 +549,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210730013,
+      210730014,
+      210730105,
+      210730106
+    ]
   },
   {
     "id": "artisans-splendent-orichalcum-dagger",
@@ -406,7 +566,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110330013,
+      110330014,
+      110330092,
+      110330093
+    ]
   },
   {
     "id": "artisans-splendent-orichalcum-gloves",
@@ -417,7 +583,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210530013,
+      210530014,
+      210530105,
+      210530106
+    ]
   },
   {
     "id": "artisans-splendent-orichalcum-greatsword",
@@ -428,7 +600,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110130013,
+      110130014,
+      110130092,
+      110130093
+    ]
   },
   {
     "id": "artisans-splendent-orichalcum-greaves",
@@ -439,7 +617,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210230013,
+      210230014,
+      210230105,
+      210230106
+    ]
   },
   {
     "id": "artisans-splendent-orichalcum-guard",
@@ -450,7 +634,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      115030013,
+      115030014,
+      115030090,
+      115030091
+    ]
   },
   {
     "id": "artisans-splendent-orichalcum-helm",
@@ -461,7 +651,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210330013,
+      210330014,
+      210330105,
+      210330106
+    ]
   },
   {
     "id": "artisans-splendent-orichalcum-longsword",
@@ -472,7 +668,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110230013,
+      110230014,
+      110230092,
+      110230093
+    ]
   },
   {
     "id": "artisans-splendent-orichalcum-mace",
@@ -483,7 +685,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110730013,
+      110730014,
+      110730092,
+      110730093
+    ]
   },
   {
     "id": "artisans-splendent-orichalcum-pauldrons",
@@ -494,7 +702,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210430013,
+      210430014,
+      210430105,
+      210430106
+    ]
   },
   {
     "id": "artisans-splendent-ruby-necklace",
@@ -505,7 +719,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310130013,
+      310130014,
+      310130107,
+      310130108
+    ]
   },
   {
     "id": "artisans-splendent-sapphire-ring",
@@ -516,7 +736,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310330013,
+      310330014,
+      310330109,
+      310330110
+    ]
   },
   {
     "id": "artisans-splendent-truth-orb",
@@ -527,7 +753,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110630013,
+      110630014,
+      110630092,
+      110630093
+    ]
   },
   {
     "id": "artisans-splendent-truth-spellbook",
@@ -538,7 +770,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110530013,
+      110530014,
+      110530092,
+      110530093
+    ]
   },
   {
     "id": "artisans-splendent-yggdrasil-bow",
@@ -549,7 +787,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110430013,
+      110430092
+    ]
   },
   {
     "id": "artisans-splendent-yggdrasil-staff",
@@ -560,7 +802,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110830013,
+      110830092
+    ]
   },
   {
     "id": "artisans-steamed-cypri",
@@ -571,7 +817,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      510716009,
+      530716033
+    ]
   },
   {
     "id": "artisans-steamed-pujery",
@@ -582,7 +832,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      510716021,
+      530716045
+    ]
   },
   {
     "id": "artisans-truth-orb",
@@ -593,7 +847,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110640013,
+      110640015
+    ]
   },
   {
     "id": "artisans-truth-spellbook",
@@ -604,7 +862,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110540013,
+      110540015
+    ]
   },
   {
     "id": "artisans-ultimate-refining-stone",
@@ -615,7 +877,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610530010,
+      630530004,
+      660530004
+    ]
   },
   {
     "id": "artisans-yggdrasil-bow",
@@ -626,7 +893,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110440013
+    ]
   },
   {
     "id": "artisans-yggdrasil-staff",
@@ -637,7 +907,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110840013
+    ]
   },
   {
     "id": "asvata-bow",
@@ -648,7 +921,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110460024
+    ]
   },
   {
     "id": "asvata-log",
@@ -661,7 +937,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      610650012,
+      630650002
+    ]
   },
   {
     "id": "asvata-paper",
@@ -672,7 +952,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      610740012
+    ]
   },
   {
     "id": "asvata-staff",
@@ -683,7 +966,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110860024
+    ]
   },
   {
     "id": "asvata-wood",
@@ -694,7 +980,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      610730011,
+      630730005
+    ]
   },
   {
     "id": "azpha",
@@ -707,7 +997,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      610670043,
+      630670003
+    ]
   },
   {
     "id": "balaurs-essence",
@@ -718,7 +1012,8 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": []
   },
   {
     "id": "benediction-scroll-bound",
@@ -728,8 +1023,12 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 250,
-    "faction": "both"
+    "npcPrice": 1000,
+    "faction": "both",
+    "gameItemIds": [
+      531060027,
+      561060012
+    ]
   },
   {
     "id": "calendula",
@@ -742,7 +1041,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      610670044,
+      630670004
+    ]
   },
   {
     "id": "catalyst-bound",
@@ -752,8 +1055,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 120,
-    "faction": "both"
+    "npcPrice": 400,
+    "faction": "both",
+    "gameItemIds": [
+      630543005
+    ]
   },
   {
     "id": "chaser-bracelet",
@@ -764,7 +1070,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310450018
+    ]
   },
   {
     "id": "cheese-bound",
@@ -774,8 +1083,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 120,
-    "faction": "both"
+    "npcPrice": 440,
+    "faction": "both",
+    "gameItemIds": [
+      630554009
+    ]
   },
   {
     "id": "conide",
@@ -788,7 +1100,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      610680053,
+      630680009
+    ]
   },
   {
     "id": "conide-pasta",
@@ -799,7 +1115,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      510716016,
+      530716022,
+      530716040,
+      530736008
+    ]
   },
   {
     "id": "coriolus",
@@ -812,7 +1134,11 @@
       "verteron"
     ],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      610680043,
+      630680001
+    ]
   },
   {
     "id": "courage-scroll-bound",
@@ -822,8 +1148,12 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 250,
-    "faction": "both"
+    "npcPrice": 1000,
+    "faction": "both",
+    "gameItemIds": [
+      531060004,
+      561060004
+    ]
   },
   {
     "id": "curry-meat-stirfry",
@@ -834,7 +1164,17 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      510716001,
+      510716013,
+      530716013,
+      530716019,
+      530716025,
+      530716037,
+      530716049,
+      560716001
+    ]
   },
   {
     "id": "curry-powder-bound",
@@ -844,8 +1184,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 100,
-    "faction": "both"
+    "npcPrice": 440,
+    "faction": "both",
+    "gameItemIds": [
+      630554006
+    ]
   },
   {
     "id": "cypri",
@@ -858,7 +1201,11 @@
       "verteron"
     ],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      610680048,
+      630680005
+    ]
   },
   {
     "id": "dark-dragon-lord-boots",
@@ -869,7 +1216,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210630020,
+      210630112
+    ]
   },
   {
     "id": "dark-dragon-lord-bow",
@@ -880,7 +1231,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110430020,
+      110430099
+    ]
   },
   {
     "id": "dark-dragon-lord-breastplate",
@@ -891,7 +1246,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210130020,
+      210130113
+    ]
   },
   {
     "id": "dark-dragon-lord-cloak",
@@ -902,7 +1261,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210730020,
+      210730112
+    ]
   },
   {
     "id": "dark-dragon-lord-dagger",
@@ -913,7 +1276,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110330020,
+      110330099
+    ]
   },
   {
     "id": "dark-dragon-lord-earrings",
@@ -924,7 +1291,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      310230020,
+      310230116
+    ]
   },
   {
     "id": "dark-dragon-lord-gloves",
@@ -935,7 +1306,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210530020,
+      210530112
+    ]
   },
   {
     "id": "dark-dragon-lord-greatsword",
@@ -946,7 +1321,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110130020,
+      110130099
+    ]
   },
   {
     "id": "dark-dragon-lord-greaves",
@@ -957,7 +1336,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210230020,
+      210230112
+    ]
   },
   {
     "id": "dark-dragon-lord-guard",
@@ -968,7 +1351,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      115030020,
+      115030097
+    ]
   },
   {
     "id": "dark-dragon-lord-helm",
@@ -979,7 +1366,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210330020,
+      210330112
+    ]
   },
   {
     "id": "dark-dragon-lord-longsword",
@@ -990,7 +1381,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110230020,
+      110230099
+    ]
   },
   {
     "id": "dark-dragon-lord-mace",
@@ -1001,7 +1396,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110730020,
+      110730099
+    ]
   },
   {
     "id": "dark-dragon-lord-necklace",
@@ -1012,7 +1411,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      310130020,
+      310130114
+    ]
   },
   {
     "id": "dark-dragon-lord-orb",
@@ -1023,7 +1426,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110630020,
+      110630099
+    ]
   },
   {
     "id": "dark-dragon-lord-pauldrons",
@@ -1034,7 +1441,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210430020,
+      210430112
+    ]
   },
   {
     "id": "dark-dragon-lord-ring",
@@ -1045,7 +1456,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      310330020,
+      310330116
+    ]
   },
   {
     "id": "dark-dragon-lord-spellbook",
@@ -1056,7 +1471,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110530020,
+      110530099
+    ]
   },
   {
     "id": "dark-dragon-lord-staff",
@@ -1067,7 +1486,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110830020,
+      110830099
+    ]
   },
   {
     "id": "dark-dragons-beef-wellington",
@@ -1078,7 +1501,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      510715026,
+      530715026
+    ]
   },
   {
     "id": "dark-dragons-chopped-steak",
@@ -1089,7 +1516,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      510715025,
+      530715025
+    ]
   },
   {
     "id": "dark-dragons-seafood-pasta",
@@ -1100,7 +1531,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      510715029,
+      530715029
+    ]
   },
   {
     "id": "dawn-bracelet",
@@ -1111,7 +1546,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310460003
+    ]
   },
   {
     "id": "diamond-decoration",
@@ -1122,7 +1560,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610730020,
+      630730002
+    ]
   },
   {
     "id": "diamond-earrings",
@@ -1133,7 +1575,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310260017,
+      310260018
+    ]
   },
   {
     "id": "diamond-gemstone",
@@ -1147,7 +1593,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610660026,
+      630660002
+    ]
   },
   {
     "id": "diamond-powder",
@@ -1158,7 +1608,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610740009,
+      630740007
+    ]
   },
   {
     "id": "ebony-dragon-lord-boots",
@@ -1169,7 +1623,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210630024,
+      210630116
+    ]
   },
   {
     "id": "ebony-dragon-lord-bow",
@@ -1180,7 +1638,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110430024,
+      110430103
+    ]
   },
   {
     "id": "ebony-dragon-lord-breastplate",
@@ -1191,7 +1653,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210130024,
+      210130117
+    ]
   },
   {
     "id": "ebony-dragon-lord-cloak",
@@ -1202,7 +1668,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210730024,
+      210730116
+    ]
   },
   {
     "id": "ebony-dragon-lord-dagger",
@@ -1213,7 +1683,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110330024,
+      110330103
+    ]
   },
   {
     "id": "ebony-dragon-lord-earrings",
@@ -1224,7 +1698,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      310230024,
+      310230120
+    ]
   },
   {
     "id": "ebony-dragon-lord-gloves",
@@ -1235,7 +1713,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210530024,
+      210530116
+    ]
   },
   {
     "id": "ebony-dragon-lord-greatsword",
@@ -1246,7 +1728,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110130024,
+      110130103
+    ]
   },
   {
     "id": "ebony-dragon-lord-greaves",
@@ -1257,7 +1743,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210230024,
+      210230116
+    ]
   },
   {
     "id": "ebony-dragon-lord-guard",
@@ -1268,7 +1758,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      115030024,
+      115030101
+    ]
   },
   {
     "id": "ebony-dragon-lord-helm",
@@ -1279,7 +1773,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210330024,
+      210330116
+    ]
   },
   {
     "id": "ebony-dragon-lord-longsword",
@@ -1290,7 +1788,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110230024,
+      110230103
+    ]
   },
   {
     "id": "ebony-dragon-lord-mace",
@@ -1301,7 +1803,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110730024,
+      110730103
+    ]
   },
   {
     "id": "ebony-dragon-lord-necklace",
@@ -1312,7 +1818,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      310130024,
+      310130118
+    ]
   },
   {
     "id": "ebony-dragon-lord-orb",
@@ -1323,7 +1833,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110630024,
+      110630103
+    ]
   },
   {
     "id": "ebony-dragon-lord-pauldrons",
@@ -1334,7 +1848,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210430024,
+      210430116
+    ]
   },
   {
     "id": "ebony-dragon-lord-ring",
@@ -1345,7 +1863,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      310330024,
+      310330120
+    ]
   },
   {
     "id": "ebony-dragon-lord-spellbook",
@@ -1356,7 +1878,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110530024,
+      110530103
+    ]
   },
   {
     "id": "ebony-dragon-lord-staff",
@@ -1367,7 +1893,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110830024,
+      110830103
+    ]
   },
   {
     "id": "enhanced-durable-balaur-scale",
@@ -1378,7 +1908,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610730024,
+      630730008
+    ]
   },
   {
     "id": "enhanced-hard-balaur-scale",
@@ -1389,7 +1923,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610730023,
+      630730007
+    ]
   },
   {
     "id": "enhanced-thick-balaur-scale",
@@ -1400,7 +1938,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610730022,
+      630730006
+    ]
   },
   {
     "id": "exceptional-ink-bound",
@@ -1410,8 +1952,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 320,
-    "faction": "both"
+    "npcPrice": 10000,
+    "faction": "both",
+    "gameItemIds": [
+      630543013
+    ]
   },
   {
     "id": "experts-asvata-bow",
@@ -1422,7 +1967,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110450017
+    ]
   },
   {
     "id": "experts-asvata-staff",
@@ -1433,7 +1981,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110850017
+    ]
   },
   {
     "id": "experts-diamond-earrings",
@@ -1444,7 +1995,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310250011,
+      310250013
+    ]
   },
   {
     "id": "experts-orichalcum-boots",
@@ -1455,7 +2010,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210650015,
+      210650017
+    ]
   },
   {
     "id": "experts-orichalcum-breastplate",
@@ -1466,7 +2025,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210150015,
+      210150017
+    ]
   },
   {
     "id": "experts-orichalcum-cloak",
@@ -1477,7 +2040,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210750015,
+      210750017
+    ]
   },
   {
     "id": "experts-orichalcum-dagger",
@@ -1488,7 +2055,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110350015,
+      110350017
+    ]
   },
   {
     "id": "experts-orichalcum-gloves",
@@ -1499,7 +2070,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210550015,
+      210550017
+    ]
   },
   {
     "id": "experts-orichalcum-greatsword",
@@ -1510,7 +2085,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110150015,
+      110150017
+    ]
   },
   {
     "id": "experts-orichalcum-greaves",
@@ -1521,7 +2100,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210250015,
+      210250017
+    ]
   },
   {
     "id": "experts-orichalcum-guard",
@@ -1532,7 +2115,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      115050015,
+      115050017
+    ]
   },
   {
     "id": "experts-orichalcum-helm",
@@ -1543,7 +2130,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210350015,
+      210350017
+    ]
   },
   {
     "id": "experts-orichalcum-longsword",
@@ -1554,7 +2145,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110250015,
+      110250017
+    ]
   },
   {
     "id": "experts-orichalcum-mace",
@@ -1565,7 +2160,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110750015,
+      110750017
+    ]
   },
   {
     "id": "experts-orichalcum-pauldrons",
@@ -1576,7 +2175,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210450015,
+      210450017
+    ]
   },
   {
     "id": "experts-refining-stone",
@@ -1587,7 +2190,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610530005,
+      630530002,
+      660530002
+    ]
   },
   {
     "id": "experts-ruby-necklace",
@@ -1598,7 +2206,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310150011,
+      310150013
+    ]
   },
   {
     "id": "experts-sapphire-ring",
@@ -1609,7 +2221,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310350011,
+      310350013
+    ]
   },
   {
     "id": "experts-splendent-asvata-bow",
@@ -1620,7 +2236,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110440014
+    ]
   },
   {
     "id": "experts-splendent-asvata-staff",
@@ -1631,7 +2250,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110840014
+    ]
   },
   {
     "id": "experts-splendent-diamond-earrings",
@@ -1642,7 +2264,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310240012,
+      310240014
+    ]
   },
   {
     "id": "experts-splendent-orichalcum-boots",
@@ -1653,7 +2279,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210640012,
+      210640014
+    ]
   },
   {
     "id": "experts-splendent-orichalcum-breastplate",
@@ -1664,7 +2294,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210140012,
+      210140014
+    ]
   },
   {
     "id": "experts-splendent-orichalcum-cloak",
@@ -1675,7 +2309,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210740012,
+      210740014
+    ]
   },
   {
     "id": "experts-splendent-orichalcum-dagger",
@@ -1686,7 +2324,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110340012,
+      110340014
+    ]
   },
   {
     "id": "experts-splendent-orichalcum-gloves",
@@ -1697,7 +2339,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210540012,
+      210540014
+    ]
   },
   {
     "id": "experts-splendent-orichalcum-greatsword",
@@ -1708,7 +2354,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110140012,
+      110140014
+    ]
   },
   {
     "id": "experts-splendent-orichalcum-greaves",
@@ -1719,7 +2369,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210240012,
+      210240014
+    ]
   },
   {
     "id": "experts-splendent-orichalcum-guard",
@@ -1730,7 +2384,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      115040012,
+      115040014
+    ]
   },
   {
     "id": "experts-splendent-orichalcum-helm",
@@ -1741,7 +2399,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210340012,
+      210340014
+    ]
   },
   {
     "id": "experts-splendent-orichalcum-longsword",
@@ -1752,7 +2414,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110240012,
+      110240014
+    ]
   },
   {
     "id": "experts-splendent-orichalcum-mace",
@@ -1763,7 +2429,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110740012,
+      110740014
+    ]
   },
   {
     "id": "experts-splendent-orichalcum-pauldrons",
@@ -1774,7 +2444,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210440012,
+      210440014
+    ]
   },
   {
     "id": "experts-splendent-ruby-necklace",
@@ -1785,7 +2459,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310140012,
+      310140014
+    ]
   },
   {
     "id": "experts-splendent-sapphire-ring",
@@ -1796,7 +2474,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310340012,
+      310340014
+    ]
   },
   {
     "id": "experts-splendent-truth-orb",
@@ -1807,7 +2489,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110640012,
+      110640014
+    ]
   },
   {
     "id": "experts-splendent-truth-spellbook",
@@ -1818,7 +2504,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110540012,
+      110540014
+    ]
   },
   {
     "id": "experts-splendent-yggdrasil-bow",
@@ -1829,7 +2519,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110440012
+    ]
   },
   {
     "id": "experts-splendent-yggdrasil-staff",
@@ -1840,7 +2533,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110840012
+    ]
   },
   {
     "id": "experts-truth-orb",
@@ -1851,7 +2547,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110650015,
+      110650017
+    ]
   },
   {
     "id": "experts-truth-spellbook",
@@ -1862,7 +2562,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110550015,
+      110550017
+    ]
   },
   {
     "id": "experts-yggdrasil-bow",
@@ -1873,7 +2577,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110450015
+    ]
   },
   {
     "id": "experts-yggdrasil-staff",
@@ -1884,7 +2591,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110850015
+    ]
   },
   {
     "id": "fine-asvata-log",
@@ -1897,7 +2607,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      610650014,
+      630650004
+    ]
   },
   {
     "id": "fine-diamond-gemstone",
@@ -1911,7 +2625,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610660029,
+      630660005
+    ]
   },
   {
     "id": "fine-durable-balaur-horn",
@@ -1922,7 +2640,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610710008,
+      630710004
+    ]
   },
   {
     "id": "fine-hard-balaur-horn",
@@ -1933,7 +2655,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610710007,
+      630710003
+    ]
   },
   {
     "id": "fine-odyle",
@@ -1948,7 +2674,11 @@
       "reshanta-lower"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610610014,
+      630610002
+    ]
   },
   {
     "id": "fine-orichalcum-ore",
@@ -1962,7 +2692,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610620014,
+      630620002
+    ]
   },
   {
     "id": "fine-ruby-gemstone",
@@ -1976,7 +2710,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610660030,
+      630660006
+    ]
   },
   {
     "id": "fine-sapphire-gemstone",
@@ -1990,7 +2728,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610660028,
+      630660004
+    ]
   },
   {
     "id": "fine-thick-balaur-horn",
@@ -2001,7 +2743,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610710006,
+      630710002
+    ]
   },
   {
     "id": "fine-yggdrasil-log",
@@ -2014,7 +2760,11 @@
       "verteron"
     ],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      610650013,
+      630650003
+    ]
   },
   {
     "id": "fresh-aria",
@@ -2027,7 +2777,11 @@
       "verteron"
     ],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      610670045,
+      630670005
+    ]
   },
   {
     "id": "fresh-azpha",
@@ -2040,7 +2794,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      610670047,
+      630670007
+    ]
   },
   {
     "id": "fresh-calendula",
@@ -2053,7 +2811,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      610670048,
+      630670008
+    ]
   },
   {
     "id": "fresh-fruit",
@@ -2064,7 +2826,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610531002,
+      630531002
+    ]
   },
   {
     "id": "fresh-raw-meat",
@@ -2075,7 +2841,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610531001,
+      630531001
+    ]
   },
   {
     "id": "fresh-targena",
@@ -2088,7 +2858,11 @@
       "verteron"
     ],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      610670046,
+      630670006
+    ]
   },
   {
     "id": "fruit-salad",
@@ -2099,7 +2873,17 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      510716002,
+      510716014,
+      530716014,
+      530716020,
+      530716026,
+      530716038,
+      530716050,
+      560716002
+    ]
   },
   {
     "id": "glass-bottle-bound",
@@ -2109,8 +2893,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 120,
-    "faction": "both"
+    "npcPrice": 400,
+    "faction": "both",
+    "gameItemIds": [
+      630543001
+    ]
   },
   {
     "id": "grilled-cypri",
@@ -2121,7 +2908,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      510716006,
+      530716018,
+      530716030,
+      530736004
+    ]
   },
   {
     "id": "grilled-pujery",
@@ -2132,7 +2925,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      510716018,
+      530716024,
+      530716042,
+      530736010
+    ]
   },
   {
     "id": "healing-potion-bound",
@@ -2142,8 +2941,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 300,
-    "faction": "both"
+    "npcPrice": 630,
+    "faction": "both",
+    "gameItemIds": [
+      530146001
+    ]
   },
   {
     "id": "inina",
@@ -2156,7 +2958,11 @@
       "verteron"
     ],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      610680047,
+      630680004
+    ]
   },
   {
     "id": "inina-pasta",
@@ -2167,7 +2973,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      510716004,
+      530716016,
+      530716028,
+      530736002
+    ]
   },
   {
     "id": "intermediate-abyssal-manastone",
@@ -2178,7 +2990,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      511351002,
+      531351002,
+      561351002
+    ]
   },
   {
     "id": "intermediate-abyssal-soulstone",
@@ -2189,7 +3006,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      513551002,
+      533551002,
+      563551002
+    ]
   },
   {
     "id": "intermediate-dragon-leather-softener-bound",
@@ -2199,8 +3021,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 2800,
-    "faction": "both"
+    "npcPrice": 5600,
+    "faction": "both",
+    "gameItemIds": [
+      630520005
+    ]
   },
   {
     "id": "intermediate-dragon-scale-hardener-bound",
@@ -2210,8 +3035,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 2800,
-    "faction": "both"
+    "npcPrice": 5600,
+    "faction": "both",
+    "gameItemIds": [
+      630520008
+    ]
   },
   {
     "id": "intermediate-manastone",
@@ -2222,7 +3050,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      511360003,
+      531360003,
+      561360002
+    ]
   },
   {
     "id": "intermediate-soulstone",
@@ -2233,7 +3066,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      513560003,
+      533560003,
+      563560002
+    ]
   },
   {
     "id": "kukuru",
@@ -2246,7 +3084,11 @@
       "verteron"
     ],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      610680044,
+      630680002
+    ]
   },
   {
     "id": "kukuru-fried-meat",
@@ -2257,7 +3099,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      510716005,
+      530716017,
+      530716029,
+      530736003
+    ]
   },
   {
     "id": "lazuli-hammer-bound",
@@ -2267,8 +3115,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 2800,
-    "faction": "both"
+    "npcPrice": 5600,
+    "faction": "both",
+    "gameItemIds": [
+      630520002
+    ]
   },
   {
     "id": "lesser-abyssal-manastone",
@@ -2279,7 +3130,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      511351001,
+      531351001,
+      561351001
+    ]
   },
   {
     "id": "lesser-abyssal-soulstone",
@@ -2290,7 +3146,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      513551001,
+      533551001,
+      563551001
+    ]
   },
   {
     "id": "lesser-dragon-leather-softener-bound",
@@ -2300,8 +3161,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 1200,
-    "faction": "both"
+    "npcPrice": 4650,
+    "faction": "both",
+    "gameItemIds": [
+      630520004
+    ]
   },
   {
     "id": "lesser-dragon-scale-hardener-bound",
@@ -2311,8 +3175,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 1200,
-    "faction": "both"
+    "npcPrice": 4650,
+    "faction": "both",
+    "gameItemIds": [
+      630520007
+    ]
   },
   {
     "id": "lesser-manastone",
@@ -2323,7 +3190,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      511360001,
+      531360001,
+      561360001
+    ]
   },
   {
     "id": "lesser-soulstone",
@@ -2334,7 +3206,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      513560001,
+      533560001,
+      563560001
+    ]
   },
   {
     "id": "liberator-bracelet",
@@ -2345,7 +3222,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310440018
+    ]
   },
   {
     "id": "life-potion-bound",
@@ -2356,7 +3236,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": 250,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      530126003,
+      560116009
+    ]
   },
   {
     "id": "life-serum-bound",
@@ -2367,7 +3251,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      530116001,
+      560116002
+    ]
   },
   {
     "id": "magic-crystal",
@@ -2378,7 +3266,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610740015,
+      630740013
+    ]
   },
   {
     "id": "mana-potion",
@@ -2389,7 +3281,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      510126003,
+      530126005
+    ]
   },
   {
     "id": "mela",
@@ -2402,7 +3298,11 @@
       "verteron"
     ],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      610680045,
+      630680003
+    ]
   },
   {
     "id": "moonstone-hammer-bound",
@@ -2412,8 +3312,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 5200,
-    "faction": "both"
+    "npcPrice": 6550,
+    "faction": "both",
+    "gameItemIds": [
+      630520003
+    ]
   },
   {
     "id": "morfa",
@@ -2426,7 +3329,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      610680049,
+      630680006
+    ]
   },
   {
     "id": "novice-alchemists-scale-bound",
@@ -2437,7 +3344,8 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": []
   },
   {
     "id": "novice-armorsmiths-fabric-bound",
@@ -2448,7 +3356,8 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": []
   },
   {
     "id": "novice-blacksmiths-hammer-bound",
@@ -2459,7 +3368,8 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": []
   },
   {
     "id": "novice-chefs-seasoning-bound",
@@ -2470,7 +3380,8 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": []
   },
   {
     "id": "novice-handicrafters-magnifying-glass-bound",
@@ -2481,7 +3392,8 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": []
   },
   {
     "id": "odyle",
@@ -2496,7 +3408,11 @@
       "reshanta-lower"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610610013,
+      630610001
+    ]
   },
   {
     "id": "ohkra",
@@ -2509,7 +3425,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      610680050,
+      630680007
+    ]
   },
   {
     "id": "ohkra-fried-meat",
@@ -2520,7 +3440,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      510716017,
+      530716023,
+      530716041,
+      530736009
+    ]
   },
   {
     "id": "old-mercenary-commander-bracelet",
@@ -2531,7 +3457,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310460006
+    ]
   },
   {
     "id": "orichalcum-boots",
@@ -2542,7 +3471,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210660023,
+      210660024
+    ]
   },
   {
     "id": "orichalcum-breastplate",
@@ -2553,7 +3486,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210160023,
+      210160024
+    ]
   },
   {
     "id": "orichalcum-cloak",
@@ -2564,7 +3501,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210760023,
+      210760024
+    ]
   },
   {
     "id": "orichalcum-dagger",
@@ -2575,7 +3516,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110360023,
+      110360024
+    ]
   },
   {
     "id": "orichalcum-gloves",
@@ -2586,7 +3531,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210560023,
+      210560024
+    ]
   },
   {
     "id": "orichalcum-greatsword",
@@ -2597,7 +3546,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110160023,
+      110160024
+    ]
   },
   {
     "id": "orichalcum-greaves",
@@ -2608,7 +3561,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210260023,
+      210260024
+    ]
   },
   {
     "id": "orichalcum-guard",
@@ -2619,7 +3576,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      115060023,
+      115060024
+    ]
   },
   {
     "id": "orichalcum-helm",
@@ -2630,7 +3591,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210360023,
+      210360024
+    ]
   },
   {
     "id": "orichalcum-ingot",
@@ -2641,7 +3606,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610710001,
+      630710001
+    ]
   },
   {
     "id": "orichalcum-longsword",
@@ -2652,7 +3621,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110260023,
+      110260024
+    ]
   },
   {
     "id": "orichalcum-mace",
@@ -2663,7 +3636,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110760023,
+      110760024
+    ]
   },
   {
     "id": "orichalcum-ore",
@@ -2677,7 +3654,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610620013,
+      630620001
+    ]
   },
   {
     "id": "orichalcum-pauldrons",
@@ -2688,7 +3669,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210460023,
+      210460024
+    ]
   },
   {
     "id": "orichalcum-solvent-bound",
@@ -2698,8 +3683,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 150,
-    "faction": "both"
+    "npcPrice": 400,
+    "faction": "both",
+    "gameItemIds": [
+      630541001
+    ]
   },
   {
     "id": "pilgrim-bracelet",
@@ -2710,7 +3698,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310440017
+    ]
   },
   {
     "id": "professional-alchemists-scale-bound",
@@ -2721,7 +3712,8 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": []
   },
   {
     "id": "professional-armorsmiths-fabric-bound",
@@ -2732,7 +3724,8 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": []
   },
   {
     "id": "professional-blacksmiths-hammer-bound",
@@ -2743,7 +3736,8 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": []
   },
   {
     "id": "professional-chefs-seasoning-bound",
@@ -2754,7 +3748,8 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": []
   },
   {
     "id": "professional-glass-bottle-bound",
@@ -2764,8 +3759,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 450,
-    "faction": "both"
+    "npcPrice": 1200,
+    "faction": "both",
+    "gameItemIds": [
+      630543002
+    ]
   },
   {
     "id": "professional-handicrafters-magnifying-glass-bound",
@@ -2776,7 +3774,8 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": []
   },
   {
     "id": "professional-ink-bound",
@@ -2786,8 +3785,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 650,
-    "faction": "both"
+    "npcPrice": 1200,
+    "faction": "both",
+    "gameItemIds": [
+      630543008
+    ]
   },
   {
     "id": "pujery",
@@ -2800,7 +3802,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      610680054,
+      630680010
+    ]
   },
   {
     "id": "pure-asvata-log",
@@ -2813,7 +3819,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      610650016,
+      630650006
+    ]
   },
   {
     "id": "pure-diamond-gemstone",
@@ -2827,7 +3837,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610660032,
+      630660008
+    ]
   },
   {
     "id": "pure-odyle",
@@ -2842,7 +3856,11 @@
       "reshanta-lower"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610610015,
+      630610003
+    ]
   },
   {
     "id": "pure-orichalcum-ore",
@@ -2856,7 +3874,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610620015,
+      630620003
+    ]
   },
   {
     "id": "pure-ruby-gemstone",
@@ -2870,7 +3892,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610660033,
+      630660009
+    ]
   },
   {
     "id": "pure-sapphire-gemstone",
@@ -2884,7 +3910,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610660031,
+      630660007
+    ]
   },
   {
     "id": "pure-yggdrasil-log",
@@ -2897,7 +3927,11 @@
       "verteron"
     ],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      610650015,
+      630650005
+    ]
   },
   {
     "id": "radiant-asvata-log",
@@ -2910,7 +3944,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      610650018,
+      630650008
+    ]
   },
   {
     "id": "radiant-diamond-gemstone",
@@ -2924,7 +3962,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610660035,
+      630660011
+    ]
   },
   {
     "id": "radiant-odyle",
@@ -2939,7 +3981,11 @@
       "reshanta-lower"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610610016,
+      630610004
+    ]
   },
   {
     "id": "radiant-orichalcum-ore",
@@ -2953,7 +3999,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610620016,
+      630620004
+    ]
   },
   {
     "id": "radiant-ruby-gemstone",
@@ -2967,7 +4017,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610660036,
+      630660012
+    ]
   },
   {
     "id": "radiant-sapphire-gemstone",
@@ -2981,7 +4035,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610660034,
+      630660010
+    ]
   },
   {
     "id": "radiant-yggdrasil-log",
@@ -2994,7 +4052,11 @@
       "verteron"
     ],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      610650017,
+      630650007
+    ]
   },
   {
     "id": "raw-leather",
@@ -3005,7 +4067,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610530011,
+      630530005
+    ]
   },
   {
     "id": "raw-triora-noodles-bound",
@@ -3015,8 +4081,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 120,
-    "faction": "both"
+    "npcPrice": 880,
+    "faction": "both",
+    "gameItemIds": [
+      630554008
+    ]
   },
   {
     "id": "raydam",
@@ -3029,7 +4098,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      610680051,
+      630680008
+    ]
   },
   {
     "id": "refining-stone",
@@ -3040,7 +4113,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610530001,
+      630530001,
+      660530001
+    ]
   },
   {
     "id": "ruby-decoration",
@@ -3051,7 +4129,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610730021,
+      630730003
+    ]
   },
   {
     "id": "ruby-gemstone",
@@ -3065,7 +4147,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610660027,
+      630660003
+    ]
   },
   {
     "id": "ruby-necklace",
@@ -3076,7 +4162,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310160017,
+      310160018
+    ]
   },
   {
     "id": "ruby-powder",
@@ -3087,7 +4177,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610740010,
+      630740008
+    ]
   },
   {
     "id": "salt-bound",
@@ -3097,8 +4191,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 80,
-    "faction": "both"
+    "npcPrice": 220,
+    "faction": "both",
+    "gameItemIds": [
+      630554002
+    ]
   },
   {
     "id": "sandpaper-bound",
@@ -3108,8 +4205,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 150,
-    "faction": "both"
+    "npcPrice": 400,
+    "faction": "both",
+    "gameItemIds": [
+      630542005
+    ]
   },
   {
     "id": "sapphire-decoration",
@@ -3120,7 +4220,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610730016,
+      630730001
+    ]
   },
   {
     "id": "sapphire-gemstone",
@@ -3134,7 +4238,11 @@
       "altgard"
     ],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610660025,
+      630660001
+    ]
   },
   {
     "id": "sapphire-powder",
@@ -3145,7 +4253,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610740008,
+      630740006
+    ]
   },
   {
     "id": "sapphire-ring",
@@ -3156,7 +4268,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310360017,
+      310360018
+    ]
   },
   {
     "id": "soft-balaur-meat",
@@ -3167,7 +4283,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610512002,
+      630512002
+    ]
   },
   {
     "id": "soy-sauce-bound",
@@ -3177,8 +4297,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 100,
-    "faction": "both"
+    "npcPrice": 440,
+    "faction": "both",
+    "gameItemIds": [
+      630554004
+    ]
   },
   {
     "id": "speed-scroll-bound",
@@ -3188,8 +4311,12 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 250,
-    "faction": "both"
+    "npcPrice": 1000,
+    "faction": "both",
+    "gameItemIds": [
+      531060003,
+      561060003
+    ]
   },
   {
     "id": "spiritstone",
@@ -3200,7 +4327,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610530014,
+      630530006
+    ]
   },
   {
     "id": "spiritstone-powder",
@@ -3211,7 +4342,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610740001,
+      630740001
+    ]
   },
   {
     "id": "splendent-asvata-bow",
@@ -3222,7 +4357,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110450016
+    ]
   },
   {
     "id": "splendent-asvata-staff",
@@ -3233,7 +4371,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110850016
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-boots",
@@ -3244,7 +4385,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210630022,
+      210630114
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-bow",
@@ -3255,7 +4400,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110430022,
+      110430101
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-breastplate",
@@ -3266,7 +4415,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210130022,
+      210130115
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-cloak",
@@ -3277,7 +4430,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210730022,
+      210730114
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-dagger",
@@ -3288,7 +4445,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110330022,
+      110330101
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-earrings",
@@ -3299,7 +4460,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      310230022,
+      310230118
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-gloves",
@@ -3310,7 +4475,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210530022,
+      210530114
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-greatsword",
@@ -3321,7 +4490,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110130022,
+      110130101
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-greaves",
@@ -3332,7 +4505,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210230022,
+      210230114
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-guard",
@@ -3343,7 +4520,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      115030022,
+      115030099
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-helm",
@@ -3354,7 +4535,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210330022,
+      210330114
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-longsword",
@@ -3365,7 +4550,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110230022,
+      110230101
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-mace",
@@ -3376,7 +4565,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110730022,
+      110730101
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-necklace",
@@ -3387,7 +4580,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      310130022,
+      310130116
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-orb",
@@ -3398,7 +4595,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110630022,
+      110630101
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-pauldrons",
@@ -3409,7 +4610,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210430022,
+      210430114
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-ring",
@@ -3420,7 +4625,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      310330022,
+      310330118
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-spellbook",
@@ -3431,7 +4640,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110530022,
+      110530101
+    ]
   },
   {
     "id": "splendent-dark-dragon-lord-staff",
@@ -3442,7 +4655,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110830022,
+      110830101
+    ]
   },
   {
     "id": "splendent-diamond-earrings",
@@ -3453,7 +4670,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310250010,
+      310250012
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-boots",
@@ -3464,7 +4685,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210630041,
+      210630118
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-bow",
@@ -3475,7 +4700,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110430046,
+      110430105
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-breastplate",
@@ -3486,7 +4715,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210130041,
+      210130119
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-cloak",
@@ -3497,7 +4730,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210730041,
+      210730118
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-dagger",
@@ -3508,7 +4745,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110330046,
+      110330105
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-earrings",
@@ -3519,7 +4760,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      310230041,
+      310230122
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-gloves",
@@ -3530,7 +4775,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210530041,
+      210530118
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-greatsword",
@@ -3541,7 +4790,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110130046,
+      110130105
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-greaves",
@@ -3552,7 +4805,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210230041,
+      210230118
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-guard",
@@ -3563,7 +4820,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      115030046,
+      115030103
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-helm",
@@ -3574,7 +4835,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210330041,
+      210330118
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-longsword",
@@ -3585,7 +4850,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110230046,
+      110230105
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-mace",
@@ -3596,7 +4865,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110730046,
+      110730105
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-necklace",
@@ -3607,7 +4880,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      310130041,
+      310130120
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-orb",
@@ -3618,7 +4895,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110630046,
+      110630105
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-pauldrons",
@@ -3629,7 +4910,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210430041,
+      210430118
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-ring",
@@ -3640,7 +4925,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      310330041,
+      310330122
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-spellbook",
@@ -3651,7 +4940,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110530046,
+      110530105
+    ]
   },
   {
     "id": "splendent-ebony-dragon-lord-staff",
@@ -3662,7 +4955,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110830046,
+      110830105
+    ]
   },
   {
     "id": "splendent-orichalcum-boots",
@@ -3673,7 +4970,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210650014,
+      210650016
+    ]
   },
   {
     "id": "splendent-orichalcum-breastplate",
@@ -3684,7 +4985,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210150014,
+      210150016
+    ]
   },
   {
     "id": "splendent-orichalcum-cloak",
@@ -3695,7 +5000,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210750014,
+      210750016
+    ]
   },
   {
     "id": "splendent-orichalcum-dagger",
@@ -3706,7 +5015,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110350014,
+      110350016
+    ]
   },
   {
     "id": "splendent-orichalcum-gloves",
@@ -3717,7 +5030,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210550014,
+      210550016
+    ]
   },
   {
     "id": "splendent-orichalcum-greatsword",
@@ -3728,7 +5045,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110150014,
+      110150016
+    ]
   },
   {
     "id": "splendent-orichalcum-greaves",
@@ -3739,7 +5060,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210250014,
+      210250016
+    ]
   },
   {
     "id": "splendent-orichalcum-guard",
@@ -3750,7 +5075,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      115050014,
+      115050016
+    ]
   },
   {
     "id": "splendent-orichalcum-helm",
@@ -3761,7 +5090,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210350014,
+      210350016
+    ]
   },
   {
     "id": "splendent-orichalcum-longsword",
@@ -3772,7 +5105,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110250014,
+      110250016
+    ]
   },
   {
     "id": "splendent-orichalcum-mace",
@@ -3783,7 +5120,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110750014,
+      110750016
+    ]
   },
   {
     "id": "splendent-orichalcum-pauldrons",
@@ -3794,7 +5135,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      210450014,
+      210450016
+    ]
   },
   {
     "id": "splendent-ruby-necklace",
@@ -3805,7 +5150,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310150010,
+      310150012
+    ]
   },
   {
     "id": "splendent-sapphire-ring",
@@ -3816,7 +5165,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310350010,
+      310350012
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-boots",
@@ -3827,7 +5180,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210630021,
+      210630113
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-bow",
@@ -3838,7 +5195,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110430021,
+      110430100
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-breastplate",
@@ -3849,7 +5210,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210130021,
+      210130114
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-cloak",
@@ -3860,7 +5225,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210730021,
+      210730113
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-dagger",
@@ -3871,7 +5240,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110330021,
+      110330100
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-earrings",
@@ -3882,7 +5255,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      310230021,
+      310230117
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-gloves",
@@ -3893,7 +5270,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210530021,
+      210530113
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-greatsword",
@@ -3904,7 +5285,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110130021,
+      110130100
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-greaves",
@@ -3915,7 +5300,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210230021,
+      210230113
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-guard",
@@ -3926,7 +5315,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      115030021,
+      115030098
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-helm",
@@ -3937,7 +5330,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210330021,
+      210330113
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-longsword",
@@ -3948,7 +5345,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110230021,
+      110230100
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-mace",
@@ -3959,7 +5360,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110730021,
+      110730100
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-necklace",
@@ -3970,7 +5375,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      310130021,
+      310130115
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-orb",
@@ -3981,7 +5390,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110630021,
+      110630100
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-pauldrons",
@@ -3992,7 +5405,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210430021,
+      210430113
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-ring",
@@ -4003,7 +5420,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      310330021,
+      310330117
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-spellbook",
@@ -4014,7 +5435,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110530021,
+      110530100
+    ]
   },
   {
     "id": "splendent-star-dragon-lord-staff",
@@ -4025,7 +5450,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110830021,
+      110830100
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-boots",
@@ -4036,7 +5465,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210630017,
+      210630109
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-bow",
@@ -4047,7 +5480,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110430017,
+      110430096
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-breastplate",
@@ -4058,7 +5495,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210130017,
+      210130110
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-cloak",
@@ -4069,7 +5510,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210730017,
+      210730109
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-dagger",
@@ -4080,7 +5525,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110330017,
+      110330096
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-earrings",
@@ -4091,7 +5540,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      310230017,
+      310230113
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-gloves",
@@ -4102,7 +5555,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210530017,
+      210530109
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-greatsword",
@@ -4113,7 +5570,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110130017,
+      110130096
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-greaves",
@@ -4124,7 +5585,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210230017,
+      210230109
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-guard",
@@ -4135,7 +5600,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      115030017,
+      115030094
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-helm",
@@ -4146,7 +5615,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210330017,
+      210330109
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-longsword",
@@ -4157,7 +5630,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110230017,
+      110230096
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-mace",
@@ -4168,7 +5645,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110730017,
+      110730096
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-necklace",
@@ -4179,7 +5660,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      310130017,
+      310130111
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-orb",
@@ -4190,7 +5675,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110630017,
+      110630096
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-pauldrons",
@@ -4201,7 +5690,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210430017,
+      210430109
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-ring",
@@ -4212,7 +5705,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      310330017,
+      310330113
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-spellbook",
@@ -4223,7 +5720,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110530017,
+      110530096
+    ]
   },
   {
     "id": "splendent-true-dragon-lord-staff",
@@ -4234,7 +5735,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110830017,
+      110830096
+    ]
   },
   {
     "id": "splendent-truth-orb",
@@ -4245,7 +5750,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110650014,
+      110650016
+    ]
   },
   {
     "id": "splendent-truth-spellbook",
@@ -4256,7 +5765,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110550014,
+      110550016
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-boots",
@@ -4267,7 +5780,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210630018,
+      210630110
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-bow",
@@ -4278,7 +5795,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110430018,
+      110430097
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-breastplate",
@@ -4289,7 +5810,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210130018,
+      210130111
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-cloak",
@@ -4300,7 +5825,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210730018,
+      210730110
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-dagger",
@@ -4311,7 +5840,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110330018,
+      110330097
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-earrings",
@@ -4322,7 +5855,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      310230018,
+      310230114
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-gloves",
@@ -4333,7 +5870,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210530018,
+      210530110
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-greatsword",
@@ -4344,7 +5885,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110130018,
+      110130097
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-greaves",
@@ -4355,7 +5900,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210230018,
+      210230110
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-guard",
@@ -4366,7 +5915,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      115030018,
+      115030095
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-helm",
@@ -4377,7 +5930,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210330018,
+      210330110
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-longsword",
@@ -4388,7 +5945,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110230018,
+      110230097
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-mace",
@@ -4399,7 +5960,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110730018,
+      110730097
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-necklace",
@@ -4410,7 +5975,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      310130018,
+      310130112
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-orb",
@@ -4421,7 +5990,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110630018,
+      110630097
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-pauldrons",
@@ -4432,7 +6005,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210430018,
+      210430110
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-ring",
@@ -4443,7 +6020,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      310330018,
+      310330114
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-spellbook",
@@ -4454,7 +6035,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110530018,
+      110530097
+    ]
   },
   {
     "id": "splendent-white-dragon-lord-staff",
@@ -4465,7 +6050,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110830018,
+      110830097
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-boots",
@@ -4476,7 +6065,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210630040,
+      210630117
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-bow",
@@ -4487,7 +6080,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110430045,
+      110430104
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-breastplate",
@@ -4498,7 +6095,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210130040,
+      210130118
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-cloak",
@@ -4509,7 +6110,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210730040,
+      210730117
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-dagger",
@@ -4520,7 +6125,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110330045,
+      110330104
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-earrings",
@@ -4531,7 +6140,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      310230040,
+      310230121
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-gloves",
@@ -4542,7 +6155,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210530040,
+      210530117
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-greatsword",
@@ -4553,7 +6170,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110130045,
+      110130104
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-greaves",
@@ -4564,7 +6185,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210230040,
+      210230117
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-guard",
@@ -4575,7 +6200,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      115030045,
+      115030102
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-helm",
@@ -4586,7 +6215,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210330040,
+      210330117
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-longsword",
@@ -4597,7 +6230,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110230045,
+      110230104
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-mace",
@@ -4608,7 +6245,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110730045,
+      110730104
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-necklace",
@@ -4619,7 +6260,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      310130040,
+      310130119
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-orb",
@@ -4630,7 +6275,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110630045,
+      110630104
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-pauldrons",
@@ -4641,7 +6290,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210430040,
+      210430117
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-ring",
@@ -4652,7 +6305,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      310330040,
+      310330121
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-spellbook",
@@ -4663,7 +6320,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110530045,
+      110530104
+    ]
   },
   {
     "id": "splendent-wise-dragon-lord-staff",
@@ -4674,7 +6335,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110830045,
+      110830104
+    ]
   },
   {
     "id": "splendent-yggdrasil-bow",
@@ -4685,7 +6350,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110450014
+    ]
   },
   {
     "id": "splendent-yggdrasil-staff",
@@ -4696,7 +6364,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110850014
+    ]
   },
   {
     "id": "star-dragon-lord-boots",
@@ -4707,7 +6378,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210630019,
+      210630111
+    ]
   },
   {
     "id": "star-dragon-lord-bow",
@@ -4718,7 +6393,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110430019,
+      110430098
+    ]
   },
   {
     "id": "star-dragon-lord-breastplate",
@@ -4729,7 +6408,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210130019,
+      210130112
+    ]
   },
   {
     "id": "star-dragon-lord-cloak",
@@ -4740,7 +6423,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210730019,
+      210730111
+    ]
   },
   {
     "id": "star-dragon-lord-dagger",
@@ -4751,7 +6438,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110330019,
+      110330098
+    ]
   },
   {
     "id": "star-dragon-lord-earrings",
@@ -4762,7 +6453,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      310230019,
+      310230115
+    ]
   },
   {
     "id": "star-dragon-lord-gloves",
@@ -4773,7 +6468,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210530019,
+      210530111
+    ]
   },
   {
     "id": "star-dragon-lord-greatsword",
@@ -4784,7 +6483,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110130019,
+      110130098
+    ]
   },
   {
     "id": "star-dragon-lord-greaves",
@@ -4795,7 +6498,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210230019,
+      210230111
+    ]
   },
   {
     "id": "star-dragon-lord-guard",
@@ -4806,7 +6513,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      115030019,
+      115030096
+    ]
   },
   {
     "id": "star-dragon-lord-helm",
@@ -4817,7 +6528,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210330019,
+      210330111
+    ]
   },
   {
     "id": "star-dragon-lord-longsword",
@@ -4828,7 +6543,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110230019,
+      110230098
+    ]
   },
   {
     "id": "star-dragon-lord-mace",
@@ -4839,7 +6558,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110730019,
+      110730098
+    ]
   },
   {
     "id": "star-dragon-lord-necklace",
@@ -4850,7 +6573,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      310130019,
+      310130113
+    ]
   },
   {
     "id": "star-dragon-lord-orb",
@@ -4861,7 +6588,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110630019,
+      110630098
+    ]
   },
   {
     "id": "star-dragon-lord-pauldrons",
@@ -4872,7 +6603,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      210430019,
+      210430111
+    ]
   },
   {
     "id": "star-dragon-lord-ring",
@@ -4883,7 +6618,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      310330019,
+      310330115
+    ]
   },
   {
     "id": "star-dragon-lord-spellbook",
@@ -4894,7 +6633,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110530019,
+      110530098
+    ]
   },
   {
     "id": "star-dragon-lord-staff",
@@ -4905,7 +6648,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      110830019,
+      110830098
+    ]
   },
   {
     "id": "status-effect-resist-scroll",
@@ -4916,7 +6663,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      511060025,
+      531060025,
+      561060011
+    ]
   },
   {
     "id": "steamed-cypri",
@@ -4927,7 +6679,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      510716003,
+      530716015,
+      530716027,
+      530736001
+    ]
   },
   {
     "id": "steamed-pujery",
@@ -4938,7 +6696,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "asmodian"
+    "faction": "asmodian",
+    "gameItemIds": [
+      510716015,
+      530716021,
+      530716039,
+      530736007
+    ]
   },
   {
     "id": "strong-leather",
@@ -4949,7 +6713,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610720011,
+      630720001
+    ]
   },
   {
     "id": "superior-benediction-scroll",
@@ -4960,7 +6728,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      511060028,
+      531060028,
+      561060013
+    ]
   },
   {
     "id": "superior-courage-scroll",
@@ -4971,7 +6744,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      511060016,
+      531060016,
+      561060009
+    ]
   },
   {
     "id": "superior-dragon-leather-softener-bound",
@@ -4981,8 +6759,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 5200,
-    "faction": "both"
+    "npcPrice": 6550,
+    "faction": "both",
+    "gameItemIds": [
+      630520006
+    ]
   },
   {
     "id": "superior-dragon-scale-hardener-bound",
@@ -4992,8 +6773,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 5200,
-    "faction": "both"
+    "npcPrice": 6550,
+    "faction": "both",
+    "gameItemIds": [
+      630520009
+    ]
   },
   {
     "id": "superior-healing-potion",
@@ -5004,7 +6788,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      510146002,
+      530146002
+    ]
   },
   {
     "id": "superior-life-potion",
@@ -5015,7 +6803,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      510126002,
+      530126004
+    ]
   },
   {
     "id": "superior-life-serum",
@@ -5026,7 +6818,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      510116006,
+      530116010,
+      560116007
+    ]
   },
   {
     "id": "superior-manastone",
@@ -5037,7 +6834,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      511360004,
+      531360004,
+      531360006,
+      561360003
+    ]
   },
   {
     "id": "superior-soulstone",
@@ -5048,7 +6851,13 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      513560004,
+      533560004,
+      533560006,
+      563560003
+    ]
   },
   {
     "id": "superior-speed-scroll",
@@ -5059,7 +6868,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      511060015,
+      531060015,
+      561060008
+    ]
   },
   {
     "id": "superior-wind-serum",
@@ -5070,7 +6884,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      510116010,
+      530116014,
+      560116008
+    ]
   },
   {
     "id": "tanned-durable-balaur-leather",
@@ -5081,7 +6900,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610710011,
+      630710007
+    ]
   },
   {
     "id": "tanned-hard-balaur-leather",
@@ -5092,7 +6915,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610710010,
+      630710006
+    ]
   },
   {
     "id": "tanned-thick-balaur-leather",
@@ -5103,7 +6930,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610710009,
+      630710005
+    ]
   },
   {
     "id": "targena",
@@ -5116,7 +6947,11 @@
       "verteron"
     ],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      610670042,
+      630670002
+    ]
   },
   {
     "id": "true-dragon-lord-boots",
@@ -5127,7 +6962,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210630015,
+      210630107
+    ]
   },
   {
     "id": "true-dragon-lord-bow",
@@ -5138,7 +6977,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110430015,
+      110430094
+    ]
   },
   {
     "id": "true-dragon-lord-breastplate",
@@ -5149,7 +6992,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210130015,
+      210130108
+    ]
   },
   {
     "id": "true-dragon-lord-cloak",
@@ -5160,7 +7007,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210730015,
+      210730107
+    ]
   },
   {
     "id": "true-dragon-lord-dagger",
@@ -5171,7 +7022,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110330015,
+      110330094
+    ]
   },
   {
     "id": "true-dragon-lord-earrings",
@@ -5182,7 +7037,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      310230015,
+      310230111
+    ]
   },
   {
     "id": "true-dragon-lord-gloves",
@@ -5193,7 +7052,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210530015,
+      210530107
+    ]
   },
   {
     "id": "true-dragon-lord-greatsword",
@@ -5204,7 +7067,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110130015,
+      110130094
+    ]
   },
   {
     "id": "true-dragon-lord-greaves",
@@ -5215,7 +7082,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210230015,
+      210230107
+    ]
   },
   {
     "id": "true-dragon-lord-guard",
@@ -5226,7 +7097,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      115030015,
+      115030092
+    ]
   },
   {
     "id": "true-dragon-lord-helm",
@@ -5237,7 +7112,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210330015,
+      210330107
+    ]
   },
   {
     "id": "true-dragon-lord-longsword",
@@ -5248,7 +7127,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110230015,
+      110230094
+    ]
   },
   {
     "id": "true-dragon-lord-mace",
@@ -5259,7 +7142,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110730015,
+      110730094
+    ]
   },
   {
     "id": "true-dragon-lord-necklace",
@@ -5270,7 +7157,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      310130015,
+      310130109
+    ]
   },
   {
     "id": "true-dragon-lord-orb",
@@ -5281,7 +7172,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110630015,
+      110630094
+    ]
   },
   {
     "id": "true-dragon-lord-pauldrons",
@@ -5292,7 +7187,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210430015,
+      210430107
+    ]
   },
   {
     "id": "true-dragon-lord-ring",
@@ -5303,7 +7202,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      310330015,
+      310330111
+    ]
   },
   {
     "id": "true-dragon-lord-spellbook",
@@ -5314,7 +7217,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110530015,
+      110530094
+    ]
   },
   {
     "id": "true-dragon-lord-staff",
@@ -5325,7 +7232,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110830015,
+      110830094
+    ]
   },
   {
     "id": "truth-orb",
@@ -5336,7 +7247,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110660023,
+      110660024
+    ]
   },
   {
     "id": "truth-spellbook",
@@ -5347,7 +7262,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      110560023,
+      110560024
+    ]
   },
   {
     "id": "ulmus-oil-bound",
@@ -5357,8 +7276,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 140,
-    "faction": "both"
+    "npcPrice": 880,
+    "faction": "both",
+    "gameItemIds": [
+      630554003
+    ]
   },
   {
     "id": "verteron-pepper-bound",
@@ -5368,8 +7290,11 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 100,
-    "faction": "elyos"
+    "npcPrice": 880,
+    "faction": "elyos",
+    "gameItemIds": [
+      630554005
+    ]
   },
   {
     "id": "white-dragon-lord-boots",
@@ -5380,7 +7305,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210630016,
+      210630108
+    ]
   },
   {
     "id": "white-dragon-lord-bow",
@@ -5391,7 +7320,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110430016,
+      110430095
+    ]
   },
   {
     "id": "white-dragon-lord-breastplate",
@@ -5402,7 +7335,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210130016,
+      210130109
+    ]
   },
   {
     "id": "white-dragon-lord-cloak",
@@ -5413,7 +7350,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210730016,
+      210730108
+    ]
   },
   {
     "id": "white-dragon-lord-dagger",
@@ -5424,7 +7365,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110330016,
+      110330095
+    ]
   },
   {
     "id": "white-dragon-lord-earrings",
@@ -5435,7 +7380,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      310230016,
+      310230112
+    ]
   },
   {
     "id": "white-dragon-lord-gloves",
@@ -5446,7 +7395,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210530016,
+      210530108
+    ]
   },
   {
     "id": "white-dragon-lord-greatsword",
@@ -5457,7 +7410,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110130016,
+      110130095
+    ]
   },
   {
     "id": "white-dragon-lord-greaves",
@@ -5468,7 +7425,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210230016,
+      210230108
+    ]
   },
   {
     "id": "white-dragon-lord-guard",
@@ -5479,7 +7440,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      115030016,
+      115030093
+    ]
   },
   {
     "id": "white-dragon-lord-helm",
@@ -5490,7 +7455,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210330016,
+      210330108
+    ]
   },
   {
     "id": "white-dragon-lord-longsword",
@@ -5501,7 +7470,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110230016,
+      110230095
+    ]
   },
   {
     "id": "white-dragon-lord-mace",
@@ -5512,7 +7485,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110730016,
+      110730095
+    ]
   },
   {
     "id": "white-dragon-lord-necklace",
@@ -5523,7 +7500,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      310130016,
+      310130110
+    ]
   },
   {
     "id": "white-dragon-lord-orb",
@@ -5534,7 +7515,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110630016,
+      110630095
+    ]
   },
   {
     "id": "white-dragon-lord-pauldrons",
@@ -5545,7 +7530,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210430016,
+      210430108
+    ]
   },
   {
     "id": "white-dragon-lord-ring",
@@ -5556,7 +7545,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      310330016,
+      310330112
+    ]
   },
   {
     "id": "white-dragon-lord-spellbook",
@@ -5567,7 +7560,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110530016,
+      110530095
+    ]
   },
   {
     "id": "white-dragon-lord-staff",
@@ -5578,7 +7575,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110830016,
+      110830095
+    ]
   },
   {
     "id": "white-dragons-beef-wellington",
@@ -5589,7 +7590,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      510715008,
+      530715008
+    ]
   },
   {
     "id": "white-dragons-chopped-steak",
@@ -5600,7 +7605,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      510715007,
+      530715007
+    ]
   },
   {
     "id": "white-dragons-seafood-pasta",
@@ -5611,7 +7620,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      510715011,
+      530715011
+    ]
   },
   {
     "id": "wind-breeze-bracelet",
@@ -5622,7 +7635,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      310450017
+    ]
   },
   {
     "id": "wind-serum",
@@ -5633,7 +7649,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      510116005,
+      530116005,
+      560116004
+    ]
   },
   {
     "id": "wise-dragon-lord-boots",
@@ -5644,7 +7665,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210630023,
+      210630115
+    ]
   },
   {
     "id": "wise-dragon-lord-bow",
@@ -5655,7 +7680,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110430023,
+      110430102
+    ]
   },
   {
     "id": "wise-dragon-lord-breastplate",
@@ -5666,7 +7695,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210130023,
+      210130116
+    ]
   },
   {
     "id": "wise-dragon-lord-cloak",
@@ -5677,7 +7710,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210730023,
+      210730115
+    ]
   },
   {
     "id": "wise-dragon-lord-dagger",
@@ -5688,7 +7725,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110330023,
+      110330102
+    ]
   },
   {
     "id": "wise-dragon-lord-earrings",
@@ -5699,7 +7740,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      310230023,
+      310230119
+    ]
   },
   {
     "id": "wise-dragon-lord-gloves",
@@ -5710,7 +7755,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210530023,
+      210530115
+    ]
   },
   {
     "id": "wise-dragon-lord-greatsword",
@@ -5721,7 +7770,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110130023,
+      110130102
+    ]
   },
   {
     "id": "wise-dragon-lord-greaves",
@@ -5732,7 +7785,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210230023,
+      210230115
+    ]
   },
   {
     "id": "wise-dragon-lord-guard",
@@ -5743,7 +7800,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      115030023,
+      115030100
+    ]
   },
   {
     "id": "wise-dragon-lord-helm",
@@ -5754,7 +7815,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210330023,
+      210330115
+    ]
   },
   {
     "id": "wise-dragon-lord-longsword",
@@ -5765,7 +7830,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110230023,
+      110230102
+    ]
   },
   {
     "id": "wise-dragon-lord-mace",
@@ -5776,7 +7845,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110730023,
+      110730102
+    ]
   },
   {
     "id": "wise-dragon-lord-necklace",
@@ -5787,7 +7860,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      310130023,
+      310130117
+    ]
   },
   {
     "id": "wise-dragon-lord-orb",
@@ -5798,7 +7875,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110630023,
+      110630102
+    ]
   },
   {
     "id": "wise-dragon-lord-pauldrons",
@@ -5809,7 +7890,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      210430023,
+      210430115
+    ]
   },
   {
     "id": "wise-dragon-lord-ring",
@@ -5820,7 +7905,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      310330023,
+      310330119
+    ]
   },
   {
     "id": "wise-dragon-lord-spellbook",
@@ -5831,7 +7920,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110530023,
+      110530102
+    ]
   },
   {
     "id": "wise-dragon-lord-staff",
@@ -5842,7 +7935,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110830023,
+      110830102
+    ]
   },
   {
     "id": "wrathful-ego",
@@ -5853,7 +7950,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610511015,
+      630511015,
+      660511003
+    ]
   },
   {
     "id": "wrathful-mind",
@@ -5864,7 +7966,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610511013,
+      630511013,
+      660511001
+    ]
   },
   {
     "id": "wrathful-will",
@@ -5875,7 +7982,12 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "both"
+    "faction": "both",
+    "gameItemIds": [
+      610511014,
+      630511014,
+      660511002
+    ]
   },
   {
     "id": "yggdrasil-bow",
@@ -5886,7 +7998,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110460023
+    ]
   },
   {
     "id": "yggdrasil-log",
@@ -5899,7 +8014,11 @@
       "verteron"
     ],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      610650011,
+      630650001
+    ]
   },
   {
     "id": "yggdrasil-paper",
@@ -5910,7 +8029,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      610740011
+    ]
   },
   {
     "id": "yggdrasil-staff",
@@ -5921,7 +8043,10 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      110860023
+    ]
   },
   {
     "id": "yggdrasil-wood",
@@ -5932,7 +8057,11 @@
     "gatherNodeId": null,
     "gatherMaps": [],
     "npcPrice": null,
-    "faction": "elyos"
+    "faction": "elyos",
+    "gameItemIds": [
+      610730006,
+      630730004
+    ]
   },
   {
     "id": "zircon-hammer-bound",
@@ -5942,7 +8071,10 @@
     "sourceDetail": "Crafting Merchant NPC",
     "gatherNodeId": null,
     "gatherMaps": [],
-    "npcPrice": 1200,
-    "faction": "both"
+    "npcPrice": 4650,
+    "faction": "both",
+    "gameItemIds": [
+      630520001
+    ]
   }
 ]

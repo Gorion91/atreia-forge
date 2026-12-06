@@ -571,7 +571,47 @@ async function fetchMapsAndTiles() {
   return { mapsSummary, gatherNodeToMaps };
 }
 
-function buildItemsCatalog(recipes, gatherNodeToMaps) {
+async function fetchItemIdsAndVendorPrices() {
+  console.log('Fetching official numeric item IDs & NPC vendor prices (credit: kinah-ledger / NCSOFT / MetaBot)...');
+  const [gath, extra, tw, vend] = await Promise.all([
+    fetchJson('https://raw.githubusercontent.com/StevenMacchia/kinah-ledger/main/data/gathering-items.json'),
+    fetchJson('https://raw.githubusercontent.com/StevenMacchia/kinah-ledger/main/data/extra-items.json'),
+    fetchJson('https://raw.githubusercontent.com/StevenMacchia/kinah-ledger/main/data/tw-items.json'),
+    fetchJson('https://raw.githubusercontent.com/StevenMacchia/kinah-ledger/main/data/vendor-prices.json'),
+  ]);
+
+  const idsByName = new Map();
+  const addId = (name, id) => {
+    const num = Number(id);
+    if (!name || !Number.isFinite(num) || num <= 0) return;
+    const clean = String(name).trim();
+    const base = clean.replace(/\s*\(Bound\)\s*$/i, '').trim();
+    for (const key of new Set([clean, base])) {
+      if (!idsByName.has(key)) idsByName.set(key, new Set());
+      idsByName.get(key).add(num);
+    }
+  };
+
+  for (const it of gath.items || []) {
+    for (const id of it.ids || []) addId(it.name, id);
+  }
+  const extraArr = Array.isArray(extra)
+    ? extra
+    : extra.items || Object.entries(extra).map(([id, v]) => ({ id, ...(typeof v === 'object' ? v : { name: v }) }));
+  for (const it of extraArr) addId(it.name || it.en, it.id);
+
+  const twArr = Array.isArray(tw) ? tw : tw.items || Object.values(tw);
+  for (const it of twArr) {
+    if (it && (it.id || it.itemId)) addId(it.name || it.en, it.id || it.itemId);
+  }
+
+  return {
+    idsByName,
+    vendorPrices: vend.prices || {},
+  };
+}
+
+function buildItemsCatalog(recipes, gatherNodeToMaps, idsByName, vendorPrices) {
   const items = new Map();
   const craftedItemIds = new Set(recipes.map((r) => r.resultItemId));
 
@@ -598,7 +638,7 @@ function buildItemsCatalog(recipes, gatherNodeToMaps) {
     } else if (isBoundVendor) {
       source = 'vendor';
       sourceDetail = 'Crafting Merchant NPC';
-      npcPrice = VENDOR_NPC_PRICES[name] ?? 200;
+      npcPrice = vendorPrices[name] ?? VENDOR_NPC_PRICES[name] ?? 200;
     } else if (isGatherable) {
       source = 'gather';
       const nodeName = gatherNodeToMaps.has(name) ? name : baseGatherName;
@@ -610,6 +650,12 @@ function buildItemsCatalog(recipes, gatherNodeToMaps) {
           : 'Essence Extraction';
     }
 
+    const baseName = name.replace(/\s*\(Bound\)\s*$/i, '').trim();
+    const idSet = new Set([
+      ...(idsByName.get(name) || []),
+      ...(idsByName.get(baseName) || []),
+    ]);
+
     const item = {
       id,
       name,
@@ -620,6 +666,7 @@ function buildItemsCatalog(recipes, gatherNodeToMaps) {
       gatherMaps,
       npcPrice,
       faction: detectFactionFromText(name),
+      gameItemIds: [...idSet].sort((a, b) => a - b),
     };
     items.set(id, item);
     return item;
@@ -639,17 +686,20 @@ async function main() {
   await fs.mkdir(DATA_DIR, { recursive: true });
   const recipes = await fetchShugoRecipes();
   const { mapsSummary, gatherNodeToMaps } = await fetchMapsAndTiles();
-  const items = buildItemsCatalog(recipes, gatherNodeToMaps);
+  const { idsByName, vendorPrices } = await fetchItemIdsAndVendorPrices();
+  const items = buildItemsCatalog(recipes, gatherNodeToMaps, idsByName, vendorPrices);
 
   const meta = {
     version: 'Global Season 1',
     syncedAt: new Date().toISOString(),
     recipeCount: recipes.length,
     itemCount: items.length,
+    mappedGameIdCount: items.filter((i) => i.gameItemIds.length > 0).length,
     maps: mapsSummary,
     credits: [
       { name: 'Shugo.GG', url: 'https://shugo.gg', note: 'Crafting recipes, mastery, success rates & map data' },
       { name: 'Noragiri/daeva_radar', url: 'https://github.com/Noragiri/daeva_radar', note: 'Indexed map markers, teleports & tiles' },
+      { name: 'StevenMacchia/kinah-ledger', url: 'https://github.com/StevenMacchia/kinah-ledger', note: 'Official numeric item IDs & NPC vendor prices' },
     ],
   };
 
@@ -657,13 +707,36 @@ async function main() {
   await fs.writeFile(path.join(DATA_DIR, 'items.json'), JSON.stringify(items, null, 2), 'utf-8');
   await fs.writeFile(path.join(DATA_DIR, 'meta.json'), JSON.stringify(meta, null, 2), 'utf-8');
 
+  // Also refresh compact item-ID dictionary for the A2Tools companion plugin if folder exists
+  const pluginDir = path.join(ROOT, 'a2tools-plugin', 'atreia-forge-tracker');
+  await fs.mkdir(pluginDir, { recursive: true });
+  const pluginItems = {};
+  for (const it of items) {
+    if (it.gameItemIds.length === 0) continue;
+    for (const gid of it.gameItemIds) {
+      pluginItems[String(gid)] = {
+        id: it.id,
+        name: it.name,
+        source: it.source,
+        rarity: it.rarity,
+      };
+    }
+  }
+  await fs.writeFile(
+    path.join(pluginDir, 'items-db.js'),
+    `// Auto-generated by scripts/sync-data.mjs — do not edit manually.\n` +
+      `// Maps official numeric AION 2 Global item IDs (tradable + bound) to Atreia Forge items.\n` +
+      `globalThis.ATREIA_ITEMS_BY_GID = ${JSON.stringify(pluginItems)};\n`,
+    'utf-8'
+  );
+
   const sourceCounts = items.reduce((acc, it) => {
     acc[it.source] = (acc[it.source] || 0) + 1;
     return acc;
   }, {});
   console.log('\nSync complete!');
   console.log('Items by source:', sourceCounts);
-  console.log('Meta:', JSON.stringify(meta, null, 2));
+  console.log(`Mapped numeric game IDs: ${meta.mappedGameIdCount}/${meta.itemCount} items (${Object.keys(pluginItems).length} numeric IDs).`);
 }
 
 main().catch((err) => {

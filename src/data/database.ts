@@ -51,6 +51,7 @@ export function buildMergedDatabase(customRecipes: Recipe[]) {
         gatherMaps: [],
         npcPrice: null,
         faction: rec.faction,
+        gameItemIds: [],
       });
     }
     for (const ing of rec.ingredients) {
@@ -65,6 +66,7 @@ export function buildMergedDatabase(customRecipes: Recipe[]) {
           gatherMaps: [],
           npcPrice: null,
           faction: 'both',
+          gameItemIds: [],
         });
       }
     }

@@ -1,0 +1,23 @@
+{
+  "id": "atreia-forge-tracker",
+  "name": "Atreia Forge Crafting Tracker",
+  "version": "1.0.0",
+  "apiVersion": 2,
+  "author": "Gorion91",
+  "description": "Tracks crafting material targets from Atreia Forge live against your bag, warehouse, server storage, gathering harvests, and Abyss monster drops, with a floating HUD overlay and alerts when ready to craft.",
+  "permissions": [
+    "storage",
+    "notify",
+    "events:character",
+    "events:inventory",
+    "events:loot",
+    "widgets"
+  ],
+  "decoders": [],
+  "ui": {
+    "panel": {
+      "width": 390,
+      "height": 540
+    }
+  }
+}

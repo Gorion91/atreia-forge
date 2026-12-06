@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Atreia Forge Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="brand">
+        <span class="crest" aria-hidden="true">◆</span>
+        <div>
+          <h1 class="title">Atreia Forge</h1>
+          <div class="char-meta" id="charMeta">Waiting for character…</div>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button type="button" id="toggleHudBtn" class="btn btn-accent">HUD</button>
+        <button type="button" id="lockHudBtn" class="btn" title="Lock/Unlock overlay click-through">🔓</button>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="row-between">
+        <label class="label" for="targetCodeInput">Target Code (AFT1)</label>
+        <button type="button" id="clearTargetBtn" class="link-btn" hidden>Clear</button>
+      </div>
+      <div class="import-row">
+        <input
+          id="targetCodeInput"
+          type="text"
+          placeholder="Paste AFT1:... from Atreia Forge"
+          autocomplete="off"
+        />
+        <button type="button" id="applyTargetBtn" class="btn btn-accent">Load</button>
+      </div>
+      <div id="importError" class="error-msg" hidden></div>
+    </section>
+
+    <section class="section">
+      <div class="mode-bar" role="group" aria-label="Tracking scope">
+        <button type="button" class="mode-btn" data-scope="all">Bag + Storage</button>
+        <button type="button" class="mode-btn" data-scope="bag">Solo Bag</button>
+        <button type="button" class="mode-btn" data-scope="session">Ex-Novo (0)</button>
+      </div>
+
+      <div class="filter-row">
+        <label class="chip-check"><input type="checkbox" id="fltGather" checked /> Gather</label>
+        <label class="chip-check"><input type="checkbox" id="fltDrop" checked /> Drop</label>
+        <label class="chip-check"><input type="checkbox" id="fltVendor" /> Vendor</label>
+        <label class="chip-check"><input type="checkbox" id="fltHideDone" /> Hide done</label>
+        <button type="button" id="resetSessionBtn" class="link-btn ml-auto" title="Reset fresh-session counters">
+          Reset 0
+        </button>
+      </div>
+    </section>
+
+    <section class="section tracker-section">
+      <div class="row-between">
+        <div class="list-heading">
+          <span id="listTitle" class="list-name">No target list loaded</span>
+          <span id="listProgress" class="progress-pill">0/0</span>
+        </div>
+        <span id="invStatus" class="inv-badge">Live only</span>
+      </div>
+
+      <div id="readyBanner" class="ready-banner" hidden>
+        ✓ Pronto a craftare! Tutti i materiali sono completi.
+      </div>
+
+      <ul id="materialList" class="material-list"></ul>
+    </section>
+
+    <section class="section footer-section">
+      <div class="row-between">
+        <span class="label">Live Activity (Gather &amp; Drops)</span>
+        <button type="button" id="exportInvBtn" class="btn">Copy Inventory (AFI1)</button>
+      </div>
+      <div id="copyFeedback" class="copy-feedback" hidden></div>
+      <ul id="activityFeed" class="activity-feed"></ul>
+    </section>
+
+    <script src="/_sdk/a2.js"></script>
+    <script src="items-db.js"></script>
+    <script src="logic.js"></script>
+    <script src="plugin.js"></script>
+  </body>
+</html>

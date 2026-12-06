@@ -1,0 +1,6 @@
+[
+  {
+    "version": "1.0.0",
+    "en": "Initial release: import Atreia Forge crafting targets (AFT1 codes), track bag/warehouse/server storage or fresh-session gather & drop quotas, floating HUD overlay, ready-to-craft notifications, and inventory export back to Atreia Forge (AFI1 codes)."
+  }
+]

@@ -11,6 +11,29 @@ import {
   decodeCraftingList,
   encodeCraftingList,
 } from '../craftingListCodec';
+import {
+  buildA2ToolsTargetExport,
+  buildOwnedMapFromA2Tools,
+  decodeA2ToolsInventoryCode,
+} from '../a2toolsBridge';
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+
+const pluginLogicSrc = fs.readFileSync(
+  path.resolve(__dirname, '../../../a2tools-plugin/atreia-forge-tracker/logic.js'),
+  'utf-8'
+);
+const pluginSandbox: Record<string, unknown> = {
+  btoa,
+  atob,
+  TextEncoder,
+  TextDecoder,
+};
+pluginSandbox.globalThis = pluginSandbox;
+vm.runInNewContext(pluginLogicSrc, pluginSandbox);
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const pluginLogic = pluginSandbox.ATREIA_TRACKER_LOGIC as any;
 import { ALL_MAPS, buildMergedDatabase } from '../../data/database';
 import { createInitialState } from '../../storage/LocalStorageAdapter';
 import type { Recipe } from '../types';
@@ -320,5 +343,136 @@ describe('Shareable Crafting List Codec (AF1:...)', () => {
   it('throws on invalid or corrupted list codes', () => {
     expect(() => decodeCraftingList('not-a-valid-code', recipes)).toThrow();
     expect(() => decodeCraftingList('AF1:%%%corrupted%%%', recipes)).toThrow();
+  });
+});
+
+describe('A2Tools Plugin Bridge & Live Tracker Logic (AFT1 / AFI1)', () => {
+  it('roundtrips Ludra targets -> A2Tools plugin (Bag/Storage/Ex-Novo + Abyss drops + Gather) -> AFI1 back to web app', () => {
+    const state = createInitialState();
+    const profile = state.profiles[0];
+    profile.faction = 'elyos';
+    profile.queue = [
+      { id: 'l1', recipeId: 'cooking-white-dragons-beef-wellington-elyos', quantity: 15 },
+      { id: 'l2', recipeId: 'alchemy-superior-speed-scroll-elyos', quantity: 14 },
+    ];
+
+    const plan = calculateCraftingPlan({
+      recipes,
+      itemsById,
+      profile,
+      recipeOverrides: {},
+      marketPrices: {},
+      npcPriceOverrides: {},
+    });
+
+    // 1. Export target code from Web App (Gather + Drop)
+    const exp = buildA2ToolsTargetExport(plan.shoppingList, itemsById, {
+      listName: 'Ludra Prep',
+      mode: 'avg',
+      includeGather: true,
+      includeDrop: true,
+      includeVendor: false,
+      includeBought: false,
+      useGrossInsteadOfNeeded: false,
+    });
+    expect(exp.code.startsWith('AFT1:')).toBe(true);
+    const meatRow = exp.rows.find((r) => r.itemId === 'soft-balaur-meat');
+    expect(meatRow).toBeDefined();
+    expect(meatRow!.gameItemIds).toContain(610512002); // Soft Balaur Meat official ID
+
+    // 2. Decode target code inside A2Tools plugin logic
+    const decodedTarget = pluginLogic.decodeTargetCode(exp.code);
+    expect(decodedTarget.name).toBe('Ludra Prep');
+    expect(decodedTarget.targets.length).toBe(exp.rows.length);
+
+    // 3. Simulate A2Tools `character.inventory` packet (Bag + Personal Warehouse + Server Storage)
+    const invStacks = [
+      { item: 610512002, count: 5, place: 'bag' }, // 5 Soft Balaur Meat in bag
+      { item: 630512002, count: 10, place: 'server' }, // 10 Soft Balaur Meat (Bound) in Server Storage
+      { item: 610610013, count: 20, place: 'warehouse' }, // 20 Odyle in Personal Warehouse
+    ];
+    const invByItem = pluginLogic.aggregateInventoryStacks(invStacks, {}, decodedTarget.targets);
+    expect(invByItem['soft-balaur-meat']).toEqual({ bag: 5, warehouse: 0, server: 10 });
+
+    // 4. Simulate live Abyss farming: Soft Balaur Meat drop + matching inventory echo (must NOT double count!)
+    const trackerState: {
+      sessionGained: Record<string, number>;
+      recentCredits: unknown[];
+    } = { sessionGained: {}, recentCredits: [] };
+    const t0 = 1796560000000;
+    pluginLogic.processLootEvent(
+      {
+        kind: 'drops',
+        at: t0,
+        drops: [
+          { item: 610512002, count: 3, owner: 'you' },
+          { item: 610512002, count: 5, owner: 'party' }, // party member drop must be ignored!
+        ],
+      },
+      trackerState,
+      {},
+      decodedTarget.targets
+    );
+    // Echo items event 300ms later with same gid & qty must be deduplicated
+    pluginLogic.processLootEvent(
+      {
+        kind: 'items',
+        at: t0 + 300,
+        items: [{ item: 610512002, total: 8, change: 'changed', gained: 3 }],
+      },
+      trackerState,
+      {},
+      decodedTarget.targets
+    );
+    // Live gather event with bonus proc on Odyle
+    pluginLogic.processLootEvent(
+      {
+        kind: 'gather',
+        at: t0 + 5000,
+        gather: { type: 'done', node: 1, status: 1, item: 610610013, count: 2, bonus: 2 },
+      },
+      trackerState,
+      {},
+      decodedTarget.targets
+    );
+
+    expect(trackerState.sessionGained['soft-balaur-meat']).toBe(3);
+    expect(trackerState.sessionGained['odyle']).toBe(4);
+
+    // 5. Compare all 3 modes: "all" (Bag+Storage), "bag" (ignore storage), "session" (Ex-Novo from 0)
+    const pAll = pluginLogic.computeProgress(decodedTarget, invByItem, trackerState.sessionGained, 'all');
+    const pBag = pluginLogic.computeProgress(decodedTarget, invByItem, trackerState.sessionGained, 'bag');
+    const pSess = pluginLogic.computeProgress(decodedTarget, invByItem, trackerState.sessionGained, 'session');
+
+    expect(pAll.rows.find((r: { id: string }) => r.id === 'soft-balaur-meat').current).toBe(15);
+    expect(pBag.rows.find((r: { id: string }) => r.id === 'soft-balaur-meat').current).toBe(5);
+    expect(pSess.rows.find((r: { id: string }) => r.id === 'soft-balaur-meat').current).toBe(3);
+
+    // 6. Export inventory snapshot AFI1 from plugin -> decode back in Web App
+    const invCode = pluginLogic.encodeInventoryCode({
+      characterName: 'Gorion',
+      scope: 'bag',
+      rows: [
+        { id: 'soft-balaur-meat', bag: 5, storage: 10, session: 3 },
+        { id: 'odyle', bag: 0, storage: 20, session: 4 },
+      ],
+    });
+    expect(invCode.startsWith('AFI1:')).toBe(true);
+
+    const decodedInv = decodeA2ToolsInventoryCode(invCode, itemsById);
+    expect(decodedInv.characterName).toBe('Gorion');
+    expect(decodedInv.defaultScope).toBe('bag');
+
+    expect(buildOwnedMapFromA2Tools(decodedInv, 'all')).toEqual({
+      'soft-balaur-meat': 15,
+      odyle: 20,
+    });
+    expect(buildOwnedMapFromA2Tools(decodedInv, 'bag')).toEqual({
+      'soft-balaur-meat': 5,
+    });
+    expect(buildOwnedMapFromA2Tools(decodedInv, 'session')).toEqual({
+      'soft-balaur-meat': 3,
+      odyle: 4,
+    });
   });
 });
