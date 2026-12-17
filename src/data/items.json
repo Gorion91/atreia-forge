@@ -294,6 +294,21 @@
     ]
   },
   {
+    "id": "artisans-orichalcum-fist",
+    "name": "Artisan's Orichalcum Fist",
+    "rarity": "Epic",
+    "source": "crafted",
+    "sourceDetail": "Blacksmithing",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "both",
+    "gameItemIds": [
+      110940013,
+      110940015
+    ]
+  },
+  {
     "id": "artisans-orichalcum-gloves",
     "name": "Artisan's Orichalcum Gloves",
     "rarity": "Epic",
@@ -572,6 +587,23 @@
       110330014,
       110330092,
       110330093
+    ]
+  },
+  {
+    "id": "artisans-splendent-orichalcum-fist",
+    "name": "Artisan's Splendent Orichalcum Fist",
+    "rarity": "Unique",
+    "source": "drop",
+    "sourceDetail": "Monster Drop / Dungeon / Auction House",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "both",
+    "gameItemIds": [
+      110930013,
+      110930014,
+      110930092,
+      110930093
     ]
   },
   {
@@ -1298,6 +1330,21 @@
     ]
   },
   {
+    "id": "dark-dragon-lord-fist",
+    "name": "Dark Dragon Lord Fist",
+    "rarity": "Unique",
+    "source": "crafted",
+    "sourceDetail": "Blacksmithing",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "asmodian",
+    "gameItemIds": [
+      110930020,
+      110930099
+    ]
+  },
+  {
     "id": "dark-dragon-lord-gloves",
     "name": "Dark Dragon Lord Gloves",
     "rarity": "Unique",
@@ -1705,6 +1752,21 @@
     ]
   },
   {
+    "id": "ebony-dragon-lord-fist",
+    "name": "Ebony Dragon Lord Fist",
+    "rarity": "Unique",
+    "source": "crafted",
+    "sourceDetail": "Blacksmithing",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "asmodian",
+    "gameItemIds": [
+      110930024,
+      110930103
+    ]
+  },
+  {
     "id": "ebony-dragon-lord-gloves",
     "name": "Ebony Dragon Lord Gloves",
     "rarity": "Unique",
@@ -1900,6 +1962,20 @@
     ]
   },
   {
+    "id": "elatrite-hammer-bound",
+    "name": "Elatrite Hammer (Bound)",
+    "rarity": "Common",
+    "source": "vendor",
+    "sourceDetail": "Crafting Merchant NPC",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": 200,
+    "faction": "both",
+    "gameItemIds": [
+      630520010
+    ]
+  },
+  {
     "id": "enhanced-durable-balaur-scale",
     "name": "Enhanced Durable Balaur Scale",
     "rarity": "Rare",
@@ -1927,6 +2003,21 @@
     "gameItemIds": [
       610730023,
       630730007
+    ]
+  },
+  {
+    "id": "enhanced-robust-balaur-scale",
+    "name": "Enhanced Robust Balaur Scale",
+    "rarity": "Rare",
+    "source": "crafted",
+    "sourceDetail": "Alchemy",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "both",
+    "gameItemIds": [
+      610730025,
+      630730009
     ]
   },
   {
@@ -2059,6 +2150,21 @@
     "gameItemIds": [
       110350015,
       110350017
+    ]
+  },
+  {
+    "id": "experts-orichalcum-fist",
+    "name": "Expert's Orichalcum Fist",
+    "rarity": "Rare",
+    "source": "crafted",
+    "sourceDetail": "Blacksmithing",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "both",
+    "gameItemIds": [
+      110950015,
+      110950017
     ]
   },
   {
@@ -2328,6 +2434,21 @@
     "gameItemIds": [
       110340012,
       110340014
+    ]
+  },
+  {
+    "id": "experts-splendent-orichalcum-fist",
+    "name": "Expert's Splendent Orichalcum Fist",
+    "rarity": "Epic",
+    "source": "drop",
+    "sourceDetail": "Monster Drop / Dungeon / Auction House",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "both",
+    "gameItemIds": [
+      110940012,
+      110940014
     ]
   },
   {
@@ -2696,6 +2817,21 @@
     "gameItemIds": [
       610620014,
       630620002
+    ]
+  },
+  {
+    "id": "fine-robust-balaur-horn",
+    "name": "Fine Robust Balaur Horn",
+    "rarity": "Rare",
+    "source": "crafted",
+    "sourceDetail": "Blacksmithing",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "both",
+    "gameItemIds": [
+      610710012,
+      630710008
     ]
   },
   {
@@ -3520,6 +3656,21 @@
     "gameItemIds": [
       110360023,
       110360024
+    ]
+  },
+  {
+    "id": "orichalcum-fist",
+    "name": "Orichalcum Fist",
+    "rarity": "Common",
+    "source": "crafted",
+    "sourceDetail": "Blacksmithing",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "both",
+    "gameItemIds": [
+      110960023,
+      110960024
     ]
   },
   {
@@ -4467,6 +4618,21 @@
     ]
   },
   {
+    "id": "splendent-dark-dragon-lord-fist",
+    "name": "Splendent Dark Dragon Lord Fist",
+    "rarity": "Heroic",
+    "source": "crafted",
+    "sourceDetail": "Blacksmithing",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "asmodian",
+    "gameItemIds": [
+      110930022,
+      110930101
+    ]
+  },
+  {
     "id": "splendent-dark-dragon-lord-gloves",
     "name": "Splendent Dark Dragon Lord Gloves",
     "rarity": "Heroic",
@@ -4767,6 +4933,21 @@
     ]
   },
   {
+    "id": "splendent-ebony-dragon-lord-fist",
+    "name": "Splendent Ebony Dragon Lord Fist",
+    "rarity": "Heroic",
+    "source": "crafted",
+    "sourceDetail": "Blacksmithing",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "asmodian",
+    "gameItemIds": [
+      110930046,
+      110930105
+    ]
+  },
+  {
     "id": "splendent-ebony-dragon-lord-gloves",
     "name": "Splendent Ebony Dragon Lord Gloves",
     "rarity": "Heroic",
@@ -5022,6 +5203,21 @@
     ]
   },
   {
+    "id": "splendent-orichalcum-fist",
+    "name": "Splendent Orichalcum Fist",
+    "rarity": "Rare",
+    "source": "drop",
+    "sourceDetail": "Monster Drop / Dungeon / Auction House",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "both",
+    "gameItemIds": [
+      110950014,
+      110950016
+    ]
+  },
+  {
     "id": "splendent-orichalcum-gloves",
     "name": "Splendent Orichalcum Gloves",
     "rarity": "Rare",
@@ -5259,6 +5455,21 @@
     "gameItemIds": [
       310230021,
       310230117
+    ]
+  },
+  {
+    "id": "splendent-star-dragon-lord-fist",
+    "name": "Splendent Star Dragon Lord Fist",
+    "rarity": "Unique",
+    "source": "crafted",
+    "sourceDetail": "Blacksmithing",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "asmodian",
+    "gameItemIds": [
+      110930021,
+      110930100
     ]
   },
   {
@@ -5544,6 +5755,21 @@
     "gameItemIds": [
       310230017,
       310230113
+    ]
+  },
+  {
+    "id": "splendent-true-dragon-lord-fist",
+    "name": "Splendent True Dragon Lord Fist",
+    "rarity": "Unique",
+    "source": "crafted",
+    "sourceDetail": "Blacksmithing",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "elyos",
+    "gameItemIds": [
+      110930017,
+      110930096
     ]
   },
   {
@@ -5862,6 +6088,21 @@
     ]
   },
   {
+    "id": "splendent-white-dragon-lord-fist",
+    "name": "Splendent White Dragon Lord Fist",
+    "rarity": "Heroic",
+    "source": "crafted",
+    "sourceDetail": "Blacksmithing",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "elyos",
+    "gameItemIds": [
+      110930018,
+      110930097
+    ]
+  },
+  {
     "id": "splendent-white-dragon-lord-gloves",
     "name": "Splendent White Dragon Lord Gloves",
     "rarity": "Heroic",
@@ -6144,6 +6385,21 @@
     "gameItemIds": [
       310230040,
       310230121
+    ]
+  },
+  {
+    "id": "splendent-wise-dragon-lord-fist",
+    "name": "Splendent Wise Dragon Lord Fist",
+    "rarity": "Heroic",
+    "source": "crafted",
+    "sourceDetail": "Blacksmithing",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "elyos",
+    "gameItemIds": [
+      110930045,
+      110930104
     ]
   },
   {
@@ -6457,6 +6713,21 @@
     "gameItemIds": [
       310230019,
       310230115
+    ]
+  },
+  {
+    "id": "star-dragon-lord-fist",
+    "name": "Star Dragon Lord Fist",
+    "rarity": "Epic",
+    "source": "crafted",
+    "sourceDetail": "Blacksmithing",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "asmodian",
+    "gameItemIds": [
+      110930019,
+      110930098
     ]
   },
   {
@@ -6922,6 +7193,21 @@
     ]
   },
   {
+    "id": "tanned-robust-balaur-leather",
+    "name": "Tanned Robust Balaur Leather",
+    "rarity": "Rare",
+    "source": "crafted",
+    "sourceDetail": "Armorsmithing",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "both",
+    "gameItemIds": [
+      610710013,
+      630710009
+    ]
+  },
+  {
     "id": "tanned-thick-balaur-leather",
     "name": "Tanned Thick Balaur Leather",
     "rarity": "Rare",
@@ -7041,6 +7327,21 @@
     "gameItemIds": [
       310230015,
       310230111
+    ]
+  },
+  {
+    "id": "true-dragon-lord-fist",
+    "name": "True Dragon Lord Fist",
+    "rarity": "Epic",
+    "source": "crafted",
+    "sourceDetail": "Blacksmithing",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "elyos",
+    "gameItemIds": [
+      110930015,
+      110930094
     ]
   },
   {
@@ -7283,6 +7584,34 @@
     ]
   },
   {
+    "id": "ultimate-dragon-leather-softener-bound",
+    "name": "Ultimate Dragon Leather Softener (Bound)",
+    "rarity": "Common",
+    "source": "vendor",
+    "sourceDetail": "Crafting Merchant NPC",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": 200,
+    "faction": "both",
+    "gameItemIds": [
+      630520011
+    ]
+  },
+  {
+    "id": "ultimate-dragon-scale-hardener-bound",
+    "name": "Ultimate Dragon Scale Hardener (Bound)",
+    "rarity": "Common",
+    "source": "vendor",
+    "sourceDetail": "Crafting Merchant NPC",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": 200,
+    "faction": "both",
+    "gameItemIds": [
+      630520012
+    ]
+  },
+  {
     "id": "verteron-pepper-bound",
     "name": "Verteron Pepper (Bound)",
     "rarity": "Common",
@@ -7384,6 +7713,21 @@
     "gameItemIds": [
       310230016,
       310230112
+    ]
+  },
+  {
+    "id": "white-dragon-lord-fist",
+    "name": "White Dragon Lord Fist",
+    "rarity": "Unique",
+    "source": "crafted",
+    "sourceDetail": "Blacksmithing",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "elyos",
+    "gameItemIds": [
+      110930016,
+      110930095
     ]
   },
   {
@@ -7744,6 +8088,21 @@
     "gameItemIds": [
       310230023,
       310230119
+    ]
+  },
+  {
+    "id": "wise-dragon-lord-fist",
+    "name": "Wise Dragon Lord Fist",
+    "rarity": "Unique",
+    "source": "crafted",
+    "sourceDetail": "Blacksmithing",
+    "gatherNodeId": null,
+    "gatherMaps": [],
+    "npcPrice": null,
+    "faction": "elyos",
+    "gameItemIds": [
+      110930023,
+      110930102
     ]
   },
   {

@@ -539,6 +539,37 @@
     ]
   },
   {
+    "id": "alchemy-enhanced-robust-balaur-scale",
+    "resultItemId": "enhanced-robust-balaur-scale",
+    "name": "Enhanced Robust Balaur Scale",
+    "profession": "Alchemy",
+    "faction": "both",
+    "rarity": "Rare",
+    "requiredMastery": 95,
+    "outputQty": 1,
+    "minSuccessRate": 0.9520000000000001,
+    "maxSuccessRate": 0.982,
+    "variant": "standard",
+    "isTransferCraft": false,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "balaurs-essence",
+        "name": "Balaur's Essence",
+        "qty": 2
+      },
+      {
+        "itemId": "ultimate-dragon-scale-hardener-bound",
+        "name": "Ultimate Dragon Scale Hardener (Bound)",
+        "qty": 1
+      }
+    ]
+  },
+  {
     "id": "alchemy-professional-alchemists-scale-bound",
     "resultItemId": "professional-alchemists-scale-bound",
     "name": "Professional Alchemist's Scale (Bound)",
@@ -3475,6 +3506,37 @@
     ]
   },
   {
+    "id": "blacksmithing-fine-robust-balaur-horn",
+    "resultItemId": "fine-robust-balaur-horn",
+    "name": "Fine Robust Balaur Horn",
+    "profession": "Blacksmithing",
+    "faction": "both",
+    "rarity": "Rare",
+    "requiredMastery": 95,
+    "outputQty": 1,
+    "minSuccessRate": 0.9520000000000001,
+    "maxSuccessRate": 0.982,
+    "variant": "standard",
+    "isTransferCraft": false,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "balaurs-essence",
+        "name": "Balaur's Essence",
+        "qty": 2
+      },
+      {
+        "itemId": "elatrite-hammer-bound",
+        "name": "Elatrite Hammer (Bound)",
+        "qty": 1
+      }
+    ]
+  },
+  {
     "id": "blacksmithing-professional-blacksmiths-hammer-bound",
     "resultItemId": "professional-blacksmiths-hammer-bound",
     "name": "Professional Blacksmith's Hammer (Bound)",
@@ -3806,6 +3868,80 @@
       {
         "itemId": "star-dragon-lord-mace",
         "name": "Star Dragon Lord Mace",
+        "qty": 1,
+        "isTransferBase": true
+      },
+      {
+        "itemId": "fine-thick-balaur-horn",
+        "name": "Fine Thick Balaur Horn",
+        "qty": 11
+      },
+      {
+        "itemId": "wrathful-mind",
+        "name": "Wrathful Mind",
+        "qty": 4
+      }
+    ]
+  },
+  {
+    "id": "blacksmithing-splendent-true-dragon-lord-fist-transfer-elyos",
+    "resultItemId": "splendent-true-dragon-lord-fist",
+    "name": "Splendent True Dragon Lord Fist",
+    "profession": "Blacksmithing",
+    "faction": "elyos",
+    "rarity": "Unique",
+    "requiredMastery": 0,
+    "outputQty": 1,
+    "minSuccessRate": 1,
+    "maxSuccessRate": 1,
+    "variant": "transfer",
+    "isTransferCraft": true,
+    "transferFromItemId": "true-dragon-lord-fist",
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "true-dragon-lord-fist",
+        "name": "True Dragon Lord Fist",
+        "qty": 1,
+        "isTransferBase": true
+      },
+      {
+        "itemId": "fine-thick-balaur-horn",
+        "name": "Fine Thick Balaur Horn",
+        "qty": 11
+      },
+      {
+        "itemId": "wrathful-mind",
+        "name": "Wrathful Mind",
+        "qty": 4
+      }
+    ]
+  },
+  {
+    "id": "blacksmithing-splendent-star-dragon-lord-fist-transfer-asmodian",
+    "resultItemId": "splendent-star-dragon-lord-fist",
+    "name": "Splendent Star Dragon Lord Fist",
+    "profession": "Blacksmithing",
+    "faction": "asmodian",
+    "rarity": "Unique",
+    "requiredMastery": 0,
+    "outputQty": 1,
+    "minSuccessRate": 1,
+    "maxSuccessRate": 1,
+    "variant": "transfer",
+    "isTransferCraft": true,
+    "transferFromItemId": "star-dragon-lord-fist",
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "star-dragon-lord-fist",
+        "name": "Star Dragon Lord Fist",
         "qty": 1,
         "isTransferBase": true
       },
@@ -4344,6 +4480,230 @@
     ]
   },
   {
+    "id": "blacksmithing-white-dragon-lord-fist-transfer-elyos",
+    "resultItemId": "white-dragon-lord-fist",
+    "name": "White Dragon Lord Fist",
+    "profession": "Blacksmithing",
+    "faction": "elyos",
+    "rarity": "Unique",
+    "requiredMastery": 0,
+    "outputQty": 1,
+    "minSuccessRate": 1,
+    "maxSuccessRate": 1,
+    "variant": "transfer",
+    "isTransferCraft": true,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "artisans-splendent-orichalcum-fist",
+        "name": "Artisan's Splendent Orichalcum Fist",
+        "qty": 1
+      },
+      {
+        "itemId": "artisans-ultimate-refining-stone",
+        "name": "Artisan's Ultimate Refining Stone",
+        "qty": 5
+      },
+      {
+        "itemId": "fine-hard-balaur-horn",
+        "name": "Fine Hard Balaur Horn",
+        "qty": 29
+      },
+      {
+        "itemId": "wrathful-mind",
+        "name": "Wrathful Mind",
+        "qty": 3
+      },
+      {
+        "itemId": "wrathful-will",
+        "name": "Wrathful Will",
+        "qty": 15
+      },
+      {
+        "itemId": "radiant-orichalcum-ore",
+        "name": "Radiant Orichalcum Ore",
+        "qty": 12
+      },
+      {
+        "itemId": "radiant-odyle",
+        "name": "Radiant Odyle",
+        "qty": 7
+      }
+    ]
+  },
+  {
+    "id": "blacksmithing-dark-dragon-lord-fist-transfer-asmodian",
+    "resultItemId": "dark-dragon-lord-fist",
+    "name": "Dark Dragon Lord Fist",
+    "profession": "Blacksmithing",
+    "faction": "asmodian",
+    "rarity": "Unique",
+    "requiredMastery": 0,
+    "outputQty": 1,
+    "minSuccessRate": 1,
+    "maxSuccessRate": 1,
+    "variant": "transfer",
+    "isTransferCraft": true,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "artisans-splendent-orichalcum-fist",
+        "name": "Artisan's Splendent Orichalcum Fist",
+        "qty": 1
+      },
+      {
+        "itemId": "artisans-ultimate-refining-stone",
+        "name": "Artisan's Ultimate Refining Stone",
+        "qty": 5
+      },
+      {
+        "itemId": "fine-hard-balaur-horn",
+        "name": "Fine Hard Balaur Horn",
+        "qty": 29
+      },
+      {
+        "itemId": "wrathful-mind",
+        "name": "Wrathful Mind",
+        "qty": 3
+      },
+      {
+        "itemId": "wrathful-will",
+        "name": "Wrathful Will",
+        "qty": 15
+      },
+      {
+        "itemId": "radiant-orichalcum-ore",
+        "name": "Radiant Orichalcum Ore",
+        "qty": 12
+      },
+      {
+        "itemId": "radiant-odyle",
+        "name": "Radiant Odyle",
+        "qty": 7
+      }
+    ]
+  },
+  {
+    "id": "blacksmithing-white-dragon-lord-guard-transfer-elyos",
+    "resultItemId": "white-dragon-lord-guard",
+    "name": "White Dragon Lord Guard",
+    "profession": "Blacksmithing",
+    "faction": "elyos",
+    "rarity": "Unique",
+    "requiredMastery": 0,
+    "outputQty": 1,
+    "minSuccessRate": 1,
+    "maxSuccessRate": 1,
+    "variant": "transfer",
+    "isTransferCraft": true,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "artisans-splendent-orichalcum-guard",
+        "name": "Artisan's Splendent Orichalcum Guard",
+        "qty": 1
+      },
+      {
+        "itemId": "artisans-ultimate-refining-stone",
+        "name": "Artisan's Ultimate Refining Stone",
+        "qty": 5
+      },
+      {
+        "itemId": "fine-hard-balaur-horn",
+        "name": "Fine Hard Balaur Horn",
+        "qty": 29
+      },
+      {
+        "itemId": "wrathful-mind",
+        "name": "Wrathful Mind",
+        "qty": 3
+      },
+      {
+        "itemId": "wrathful-will",
+        "name": "Wrathful Will",
+        "qty": 15
+      },
+      {
+        "itemId": "radiant-orichalcum-ore",
+        "name": "Radiant Orichalcum Ore",
+        "qty": 12
+      },
+      {
+        "itemId": "radiant-odyle",
+        "name": "Radiant Odyle",
+        "qty": 7
+      }
+    ]
+  },
+  {
+    "id": "blacksmithing-dark-dragon-lord-guard-transfer-asmodian",
+    "resultItemId": "dark-dragon-lord-guard",
+    "name": "Dark Dragon Lord Guard",
+    "profession": "Blacksmithing",
+    "faction": "asmodian",
+    "rarity": "Unique",
+    "requiredMastery": 0,
+    "outputQty": 1,
+    "minSuccessRate": 1,
+    "maxSuccessRate": 1,
+    "variant": "transfer",
+    "isTransferCraft": true,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "artisans-splendent-orichalcum-guard",
+        "name": "Artisan's Splendent Orichalcum Guard",
+        "qty": 1
+      },
+      {
+        "itemId": "artisans-ultimate-refining-stone",
+        "name": "Artisan's Ultimate Refining Stone",
+        "qty": 5
+      },
+      {
+        "itemId": "fine-hard-balaur-horn",
+        "name": "Fine Hard Balaur Horn",
+        "qty": 29
+      },
+      {
+        "itemId": "wrathful-mind",
+        "name": "Wrathful Mind",
+        "qty": 3
+      },
+      {
+        "itemId": "wrathful-will",
+        "name": "Wrathful Will",
+        "qty": 15
+      },
+      {
+        "itemId": "radiant-orichalcum-ore",
+        "name": "Radiant Orichalcum Ore",
+        "qty": 12
+      },
+      {
+        "itemId": "radiant-odyle",
+        "name": "Radiant Odyle",
+        "qty": 7
+      }
+    ]
+  },
+  {
     "id": "blacksmithing-splendent-white-dragon-lord-longsword-transfer-elyos",
     "resultItemId": "splendent-white-dragon-lord-longsword",
     "name": "Splendent White Dragon Lord Longsword",
@@ -4720,114 +5080,96 @@
     ]
   },
   {
-    "id": "blacksmithing-white-dragon-lord-guard-transfer-elyos",
-    "resultItemId": "white-dragon-lord-guard",
-    "name": "White Dragon Lord Guard",
+    "id": "blacksmithing-splendent-white-dragon-lord-fist-transfer-elyos",
+    "resultItemId": "splendent-white-dragon-lord-fist",
+    "name": "Splendent White Dragon Lord Fist",
     "profession": "Blacksmithing",
     "faction": "elyos",
-    "rarity": "Unique",
+    "rarity": "Heroic",
     "requiredMastery": 0,
     "outputQty": 1,
     "minSuccessRate": 1,
     "maxSuccessRate": 1,
     "variant": "transfer",
     "isTransferCraft": true,
-    "transferFromItemId": null,
+    "transferFromItemId": "white-dragon-lord-fist",
     "comboType": "none",
     "comboActivationRate": 0,
     "comboSuccessRate": 1,
     "comboYieldMultiplier": 1,
     "ingredients": [
       {
-        "itemId": "artisans-splendent-orichalcum-guard",
-        "name": "Artisan's Splendent Orichalcum Guard",
-        "qty": 1
-      },
-      {
-        "itemId": "artisans-ultimate-refining-stone",
-        "name": "Artisan's Ultimate Refining Stone",
-        "qty": 5
+        "itemId": "white-dragon-lord-fist",
+        "name": "White Dragon Lord Fist",
+        "qty": 1,
+        "isTransferBase": true
       },
       {
         "itemId": "fine-hard-balaur-horn",
         "name": "Fine Hard Balaur Horn",
-        "qty": 29
-      },
-      {
-        "itemId": "wrathful-mind",
-        "name": "Wrathful Mind",
-        "qty": 3
+        "qty": 15
       },
       {
         "itemId": "wrathful-will",
         "name": "Wrathful Will",
-        "qty": 15
+        "qty": 5
       },
       {
         "itemId": "radiant-orichalcum-ore",
         "name": "Radiant Orichalcum Ore",
-        "qty": 12
+        "qty": 1
       },
       {
         "itemId": "radiant-odyle",
         "name": "Radiant Odyle",
-        "qty": 7
+        "qty": 2
       }
     ]
   },
   {
-    "id": "blacksmithing-dark-dragon-lord-guard-transfer-asmodian",
-    "resultItemId": "dark-dragon-lord-guard",
-    "name": "Dark Dragon Lord Guard",
+    "id": "blacksmithing-splendent-dark-dragon-lord-fist-transfer-asmodian",
+    "resultItemId": "splendent-dark-dragon-lord-fist",
+    "name": "Splendent Dark Dragon Lord Fist",
     "profession": "Blacksmithing",
     "faction": "asmodian",
-    "rarity": "Unique",
+    "rarity": "Heroic",
     "requiredMastery": 0,
     "outputQty": 1,
     "minSuccessRate": 1,
     "maxSuccessRate": 1,
     "variant": "transfer",
     "isTransferCraft": true,
-    "transferFromItemId": null,
+    "transferFromItemId": "dark-dragon-lord-fist",
     "comboType": "none",
     "comboActivationRate": 0,
     "comboSuccessRate": 1,
     "comboYieldMultiplier": 1,
     "ingredients": [
       {
-        "itemId": "artisans-splendent-orichalcum-guard",
-        "name": "Artisan's Splendent Orichalcum Guard",
-        "qty": 1
-      },
-      {
-        "itemId": "artisans-ultimate-refining-stone",
-        "name": "Artisan's Ultimate Refining Stone",
-        "qty": 5
+        "itemId": "dark-dragon-lord-fist",
+        "name": "Dark Dragon Lord Fist",
+        "qty": 1,
+        "isTransferBase": true
       },
       {
         "itemId": "fine-hard-balaur-horn",
         "name": "Fine Hard Balaur Horn",
-        "qty": 29
-      },
-      {
-        "itemId": "wrathful-mind",
-        "name": "Wrathful Mind",
-        "qty": 3
+        "qty": 15
       },
       {
         "itemId": "wrathful-will",
         "name": "Wrathful Will",
-        "qty": 15
+        "qty": 5
       },
       {
         "itemId": "radiant-orichalcum-ore",
         "name": "Radiant Orichalcum Ore",
-        "qty": 12
+        "qty": 1
       },
       {
         "itemId": "radiant-odyle",
         "name": "Radiant Odyle",
-        "qty": 7
+        "qty": 2
       }
     ]
   },
@@ -5414,6 +5756,250 @@
     ]
   },
   {
+    "id": "blacksmithing-wise-dragon-lord-fist-transfer-elyos",
+    "resultItemId": "wise-dragon-lord-fist",
+    "name": "Wise Dragon Lord Fist",
+    "profession": "Blacksmithing",
+    "faction": "elyos",
+    "rarity": "Unique",
+    "requiredMastery": 0,
+    "outputQty": 1,
+    "minSuccessRate": 1,
+    "maxSuccessRate": 1,
+    "variant": "transfer",
+    "isTransferCraft": true,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "artisans-splendent-orichalcum-fist",
+        "name": "Artisan's Splendent Orichalcum Fist",
+        "qty": 1
+      },
+      {
+        "itemId": "artisans-ultimate-refining-stone",
+        "name": "Artisan's Ultimate Refining Stone",
+        "qty": 6
+      },
+      {
+        "itemId": "fine-durable-balaur-horn",
+        "name": "Fine Durable Balaur Horn",
+        "qty": 41
+      },
+      {
+        "itemId": "wrathful-mind",
+        "name": "Wrathful Mind",
+        "qty": 3
+      },
+      {
+        "itemId": "wrathful-will",
+        "name": "Wrathful Will",
+        "qty": 3
+      },
+      {
+        "itemId": "wrathful-ego",
+        "name": "Wrathful Ego",
+        "qty": 20
+      },
+      {
+        "itemId": "radiant-orichalcum-ore",
+        "name": "Radiant Orichalcum Ore",
+        "qty": 15
+      },
+      {
+        "itemId": "radiant-odyle",
+        "name": "Radiant Odyle",
+        "qty": 9
+      }
+    ]
+  },
+  {
+    "id": "blacksmithing-ebony-dragon-lord-fist-transfer-asmodian",
+    "resultItemId": "ebony-dragon-lord-fist",
+    "name": "Ebony Dragon Lord Fist",
+    "profession": "Blacksmithing",
+    "faction": "asmodian",
+    "rarity": "Unique",
+    "requiredMastery": 0,
+    "outputQty": 1,
+    "minSuccessRate": 1,
+    "maxSuccessRate": 1,
+    "variant": "transfer",
+    "isTransferCraft": true,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "artisans-splendent-orichalcum-fist",
+        "name": "Artisan's Splendent Orichalcum Fist",
+        "qty": 1
+      },
+      {
+        "itemId": "artisans-ultimate-refining-stone",
+        "name": "Artisan's Ultimate Refining Stone",
+        "qty": 6
+      },
+      {
+        "itemId": "fine-durable-balaur-horn",
+        "name": "Fine Durable Balaur Horn",
+        "qty": 41
+      },
+      {
+        "itemId": "wrathful-mind",
+        "name": "Wrathful Mind",
+        "qty": 3
+      },
+      {
+        "itemId": "wrathful-will",
+        "name": "Wrathful Will",
+        "qty": 3
+      },
+      {
+        "itemId": "wrathful-ego",
+        "name": "Wrathful Ego",
+        "qty": 20
+      },
+      {
+        "itemId": "radiant-orichalcum-ore",
+        "name": "Radiant Orichalcum Ore",
+        "qty": 15
+      },
+      {
+        "itemId": "radiant-odyle",
+        "name": "Radiant Odyle",
+        "qty": 9
+      }
+    ]
+  },
+  {
+    "id": "blacksmithing-wise-dragon-lord-guard-transfer-elyos",
+    "resultItemId": "wise-dragon-lord-guard",
+    "name": "Wise Dragon Lord Guard",
+    "profession": "Blacksmithing",
+    "faction": "elyos",
+    "rarity": "Unique",
+    "requiredMastery": 0,
+    "outputQty": 1,
+    "minSuccessRate": 1,
+    "maxSuccessRate": 1,
+    "variant": "transfer",
+    "isTransferCraft": true,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "artisans-splendent-orichalcum-guard",
+        "name": "Artisan's Splendent Orichalcum Guard",
+        "qty": 1
+      },
+      {
+        "itemId": "artisans-ultimate-refining-stone",
+        "name": "Artisan's Ultimate Refining Stone",
+        "qty": 6
+      },
+      {
+        "itemId": "fine-durable-balaur-horn",
+        "name": "Fine Durable Balaur Horn",
+        "qty": 41
+      },
+      {
+        "itemId": "wrathful-mind",
+        "name": "Wrathful Mind",
+        "qty": 3
+      },
+      {
+        "itemId": "wrathful-will",
+        "name": "Wrathful Will",
+        "qty": 3
+      },
+      {
+        "itemId": "wrathful-ego",
+        "name": "Wrathful Ego",
+        "qty": 20
+      },
+      {
+        "itemId": "radiant-orichalcum-ore",
+        "name": "Radiant Orichalcum Ore",
+        "qty": 15
+      },
+      {
+        "itemId": "radiant-odyle",
+        "name": "Radiant Odyle",
+        "qty": 9
+      }
+    ]
+  },
+  {
+    "id": "blacksmithing-ebony-dragon-lord-guard-transfer-asmodian",
+    "resultItemId": "ebony-dragon-lord-guard",
+    "name": "Ebony Dragon Lord Guard",
+    "profession": "Blacksmithing",
+    "faction": "asmodian",
+    "rarity": "Unique",
+    "requiredMastery": 0,
+    "outputQty": 1,
+    "minSuccessRate": 1,
+    "maxSuccessRate": 1,
+    "variant": "transfer",
+    "isTransferCraft": true,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "artisans-splendent-orichalcum-guard",
+        "name": "Artisan's Splendent Orichalcum Guard",
+        "qty": 1
+      },
+      {
+        "itemId": "artisans-ultimate-refining-stone",
+        "name": "Artisan's Ultimate Refining Stone",
+        "qty": 6
+      },
+      {
+        "itemId": "fine-durable-balaur-horn",
+        "name": "Fine Durable Balaur Horn",
+        "qty": 41
+      },
+      {
+        "itemId": "wrathful-mind",
+        "name": "Wrathful Mind",
+        "qty": 3
+      },
+      {
+        "itemId": "wrathful-will",
+        "name": "Wrathful Will",
+        "qty": 3
+      },
+      {
+        "itemId": "wrathful-ego",
+        "name": "Wrathful Ego",
+        "qty": 20
+      },
+      {
+        "itemId": "radiant-orichalcum-ore",
+        "name": "Radiant Orichalcum Ore",
+        "qty": 15
+      },
+      {
+        "itemId": "radiant-odyle",
+        "name": "Radiant Odyle",
+        "qty": 9
+      }
+    ]
+  },
+  {
     "id": "blacksmithing-splendent-wise-dragon-lord-longsword-transfer-elyos",
     "resultItemId": "splendent-wise-dragon-lord-longsword",
     "name": "Splendent Wise Dragon Lord Longsword",
@@ -5830,124 +6416,106 @@
     ]
   },
   {
-    "id": "blacksmithing-wise-dragon-lord-guard-transfer-elyos",
-    "resultItemId": "wise-dragon-lord-guard",
-    "name": "Wise Dragon Lord Guard",
+    "id": "blacksmithing-splendent-wise-dragon-lord-fist-transfer-elyos",
+    "resultItemId": "splendent-wise-dragon-lord-fist",
+    "name": "Splendent Wise Dragon Lord Fist",
     "profession": "Blacksmithing",
     "faction": "elyos",
-    "rarity": "Unique",
+    "rarity": "Heroic",
     "requiredMastery": 0,
     "outputQty": 1,
     "minSuccessRate": 1,
     "maxSuccessRate": 1,
     "variant": "transfer",
     "isTransferCraft": true,
-    "transferFromItemId": null,
+    "transferFromItemId": "wise-dragon-lord-fist",
     "comboType": "none",
     "comboActivationRate": 0,
     "comboSuccessRate": 1,
     "comboYieldMultiplier": 1,
     "ingredients": [
       {
-        "itemId": "artisans-splendent-orichalcum-guard",
-        "name": "Artisan's Splendent Orichalcum Guard",
-        "qty": 1
+        "itemId": "wise-dragon-lord-fist",
+        "name": "Wise Dragon Lord Fist",
+        "qty": 1,
+        "isTransferBase": true
       },
       {
         "itemId": "artisans-ultimate-refining-stone",
         "name": "Artisan's Ultimate Refining Stone",
-        "qty": 6
+        "qty": 2
       },
       {
         "itemId": "fine-durable-balaur-horn",
         "name": "Fine Durable Balaur Horn",
-        "qty": 41
-      },
-      {
-        "itemId": "wrathful-mind",
-        "name": "Wrathful Mind",
-        "qty": 3
-      },
-      {
-        "itemId": "wrathful-will",
-        "name": "Wrathful Will",
-        "qty": 3
+        "qty": 21
       },
       {
         "itemId": "wrathful-ego",
         "name": "Wrathful Ego",
-        "qty": 20
+        "qty": 7
       },
       {
         "itemId": "radiant-orichalcum-ore",
         "name": "Radiant Orichalcum Ore",
-        "qty": 15
+        "qty": 2
       },
       {
         "itemId": "radiant-odyle",
         "name": "Radiant Odyle",
-        "qty": 9
+        "qty": 3
       }
     ]
   },
   {
-    "id": "blacksmithing-ebony-dragon-lord-guard-transfer-asmodian",
-    "resultItemId": "ebony-dragon-lord-guard",
-    "name": "Ebony Dragon Lord Guard",
+    "id": "blacksmithing-splendent-ebony-dragon-lord-fist-transfer-asmodian",
+    "resultItemId": "splendent-ebony-dragon-lord-fist",
+    "name": "Splendent Ebony Dragon Lord Fist",
     "profession": "Blacksmithing",
     "faction": "asmodian",
-    "rarity": "Unique",
+    "rarity": "Heroic",
     "requiredMastery": 0,
     "outputQty": 1,
     "minSuccessRate": 1,
     "maxSuccessRate": 1,
     "variant": "transfer",
     "isTransferCraft": true,
-    "transferFromItemId": null,
+    "transferFromItemId": "ebony-dragon-lord-fist",
     "comboType": "none",
     "comboActivationRate": 0,
     "comboSuccessRate": 1,
     "comboYieldMultiplier": 1,
     "ingredients": [
       {
-        "itemId": "artisans-splendent-orichalcum-guard",
-        "name": "Artisan's Splendent Orichalcum Guard",
-        "qty": 1
+        "itemId": "ebony-dragon-lord-fist",
+        "name": "Ebony Dragon Lord Fist",
+        "qty": 1,
+        "isTransferBase": true
       },
       {
         "itemId": "artisans-ultimate-refining-stone",
         "name": "Artisan's Ultimate Refining Stone",
-        "qty": 6
+        "qty": 2
       },
       {
         "itemId": "fine-durable-balaur-horn",
         "name": "Fine Durable Balaur Horn",
-        "qty": 41
-      },
-      {
-        "itemId": "wrathful-mind",
-        "name": "Wrathful Mind",
-        "qty": 3
-      },
-      {
-        "itemId": "wrathful-will",
-        "name": "Wrathful Will",
-        "qty": 3
+        "qty": 21
       },
       {
         "itemId": "wrathful-ego",
         "name": "Wrathful Ego",
-        "qty": 20
+        "qty": 7
       },
       {
         "itemId": "radiant-orichalcum-ore",
         "name": "Radiant Orichalcum Ore",
-        "qty": 15
+        "qty": 2
       },
       {
         "itemId": "radiant-odyle",
         "name": "Radiant Odyle",
-        "qty": 9
+        "qty": 3
       }
     ]
   },
@@ -6200,6 +6768,42 @@
     ]
   },
   {
+    "id": "blacksmithing-orichalcum-fist",
+    "resultItemId": "orichalcum-fist",
+    "name": "Orichalcum Fist",
+    "profession": "Blacksmithing",
+    "faction": "both",
+    "rarity": "Common",
+    "requiredMastery": 3,
+    "outputQty": 1,
+    "minSuccessRate": 0.74,
+    "maxSuccessRate": 0.9309999999999999,
+    "variant": "standard",
+    "isTransferCraft": false,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "orichalcum-ingot",
+        "name": "Orichalcum Ingot",
+        "qty": 3
+      },
+      {
+        "itemId": "refining-stone",
+        "name": "Refining Stone",
+        "qty": 5
+      },
+      {
+        "itemId": "odyle",
+        "name": "Odyle",
+        "qty": 2
+      }
+    ]
+  },
+  {
     "id": "blacksmithing-orichalcum-guard",
     "resultItemId": "orichalcum-guard",
     "name": "Orichalcum Guard",
@@ -6380,6 +6984,47 @@
       {
         "itemId": "splendent-orichalcum-mace",
         "name": "Splendent Orichalcum Mace",
+        "qty": 1
+      },
+      {
+        "itemId": "experts-refining-stone",
+        "name": "Expert's Refining Stone",
+        "qty": 5
+      },
+      {
+        "itemId": "fine-orichalcum-ore",
+        "name": "Fine Orichalcum Ore",
+        "qty": 6
+      },
+      {
+        "itemId": "fine-odyle",
+        "name": "Fine Odyle",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "id": "blacksmithing-experts-orichalcum-fist",
+    "resultItemId": "experts-orichalcum-fist",
+    "name": "Expert's Orichalcum Fist",
+    "profession": "Blacksmithing",
+    "faction": "both",
+    "rarity": "Rare",
+    "requiredMastery": 15,
+    "outputQty": 1,
+    "minSuccessRate": 0.768,
+    "maxSuccessRate": 0.946,
+    "variant": "standard",
+    "isTransferCraft": false,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "splendent-orichalcum-fist",
+        "name": "Splendent Orichalcum Fist",
         "qty": 1
       },
       {
@@ -6585,6 +7230,47 @@
       {
         "itemId": "experts-splendent-orichalcum-mace",
         "name": "Expert's Splendent Orichalcum Mace",
+        "qty": 1
+      },
+      {
+        "itemId": "artisans-refining-stone",
+        "name": "Artisan's Refining Stone",
+        "qty": 5
+      },
+      {
+        "itemId": "pure-orichalcum-ore",
+        "name": "Pure Orichalcum Ore",
+        "qty": 8
+      },
+      {
+        "itemId": "pure-odyle",
+        "name": "Pure Odyle",
+        "qty": 4
+      }
+    ]
+  },
+  {
+    "id": "blacksmithing-artisans-orichalcum-fist",
+    "resultItemId": "artisans-orichalcum-fist",
+    "name": "Artisan's Orichalcum Fist",
+    "profession": "Blacksmithing",
+    "faction": "both",
+    "rarity": "Epic",
+    "requiredMastery": 30,
+    "outputQty": 1,
+    "minSuccessRate": 0.7959999999999999,
+    "maxSuccessRate": 0.968,
+    "variant": "standard",
+    "isTransferCraft": false,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "experts-splendent-orichalcum-fist",
+        "name": "Expert's Splendent Orichalcum Fist",
         "qty": 1
       },
       {
@@ -7054,6 +7740,108 @@
     ]
   },
   {
+    "id": "blacksmithing-true-dragon-lord-fist-elyos",
+    "resultItemId": "true-dragon-lord-fist",
+    "name": "True Dragon Lord Fist",
+    "profession": "Blacksmithing",
+    "faction": "elyos",
+    "rarity": "Epic",
+    "requiredMastery": 55,
+    "outputQty": 1,
+    "minSuccessRate": 0.675,
+    "maxSuccessRate": 0.946,
+    "variant": "standard",
+    "isTransferCraft": false,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "artisans-splendent-orichalcum-fist",
+        "name": "Artisan's Splendent Orichalcum Fist",
+        "qty": 1
+      },
+      {
+        "itemId": "artisans-ultimate-refining-stone",
+        "name": "Artisan's Ultimate Refining Stone",
+        "qty": 4
+      },
+      {
+        "itemId": "fine-thick-balaur-horn",
+        "name": "Fine Thick Balaur Horn",
+        "qty": 22
+      },
+      {
+        "itemId": "wrathful-mind",
+        "name": "Wrathful Mind",
+        "qty": 10
+      },
+      {
+        "itemId": "radiant-orichalcum-ore",
+        "name": "Radiant Orichalcum Ore",
+        "qty": 9
+      },
+      {
+        "itemId": "radiant-odyle",
+        "name": "Radiant Odyle",
+        "qty": 5
+      }
+    ]
+  },
+  {
+    "id": "blacksmithing-star-dragon-lord-fist-asmodian",
+    "resultItemId": "star-dragon-lord-fist",
+    "name": "Star Dragon Lord Fist",
+    "profession": "Blacksmithing",
+    "faction": "asmodian",
+    "rarity": "Epic",
+    "requiredMastery": 55,
+    "outputQty": 1,
+    "minSuccessRate": 0.675,
+    "maxSuccessRate": 0.946,
+    "variant": "standard",
+    "isTransferCraft": false,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "artisans-splendent-orichalcum-fist",
+        "name": "Artisan's Splendent Orichalcum Fist",
+        "qty": 1
+      },
+      {
+        "itemId": "artisans-ultimate-refining-stone",
+        "name": "Artisan's Ultimate Refining Stone",
+        "qty": 4
+      },
+      {
+        "itemId": "fine-thick-balaur-horn",
+        "name": "Fine Thick Balaur Horn",
+        "qty": 22
+      },
+      {
+        "itemId": "wrathful-mind",
+        "name": "Wrathful Mind",
+        "qty": 10
+      },
+      {
+        "itemId": "radiant-orichalcum-ore",
+        "name": "Radiant Orichalcum Ore",
+        "qty": 9
+      },
+      {
+        "itemId": "radiant-odyle",
+        "name": "Radiant Odyle",
+        "qty": 5
+      }
+    ]
+  },
+  {
     "id": "blacksmithing-true-dragon-lord-longsword-guaranteed-bound-elyos",
     "resultItemId": "true-dragon-lord-longsword",
     "name": "True Dragon Lord Longsword",
@@ -7105,6 +7893,57 @@
     ]
   },
   {
+    "id": "blacksmithing-true-dragon-lord-fist-guaranteed-bound-elyos",
+    "resultItemId": "true-dragon-lord-fist",
+    "name": "True Dragon Lord Fist",
+    "profession": "Blacksmithing",
+    "faction": "elyos",
+    "rarity": "Epic",
+    "requiredMastery": 55,
+    "outputQty": 1,
+    "minSuccessRate": 1,
+    "maxSuccessRate": 1,
+    "variant": "guaranteed_bound",
+    "isTransferCraft": false,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "artisans-splendent-orichalcum-fist",
+        "name": "Artisan's Splendent Orichalcum Fist",
+        "qty": 1
+      },
+      {
+        "itemId": "artisans-ultimate-refining-stone",
+        "name": "Artisan's Ultimate Refining Stone",
+        "qty": 4
+      },
+      {
+        "itemId": "fine-thick-balaur-horn",
+        "name": "Fine Thick Balaur Horn",
+        "qty": 22
+      },
+      {
+        "itemId": "wrathful-mind",
+        "name": "Wrathful Mind",
+        "qty": 10
+      },
+      {
+        "itemId": "radiant-orichalcum-ore",
+        "name": "Radiant Orichalcum Ore",
+        "qty": 9
+      },
+      {
+        "itemId": "radiant-odyle",
+        "name": "Radiant Odyle",
+        "qty": 5
+      }
+    ]
+  },
+  {
     "id": "blacksmithing-star-dragon-lord-longsword-guaranteed-bound-asmodian",
     "resultItemId": "star-dragon-lord-longsword",
     "name": "Star Dragon Lord Longsword",
@@ -7126,6 +7965,57 @@
       {
         "itemId": "artisans-splendent-orichalcum-longsword",
         "name": "Artisan's Splendent Orichalcum Longsword",
+        "qty": 1
+      },
+      {
+        "itemId": "artisans-ultimate-refining-stone",
+        "name": "Artisan's Ultimate Refining Stone",
+        "qty": 4
+      },
+      {
+        "itemId": "fine-thick-balaur-horn",
+        "name": "Fine Thick Balaur Horn",
+        "qty": 22
+      },
+      {
+        "itemId": "wrathful-mind",
+        "name": "Wrathful Mind",
+        "qty": 10
+      },
+      {
+        "itemId": "radiant-orichalcum-ore",
+        "name": "Radiant Orichalcum Ore",
+        "qty": 9
+      },
+      {
+        "itemId": "radiant-odyle",
+        "name": "Radiant Odyle",
+        "qty": 5
+      }
+    ]
+  },
+  {
+    "id": "blacksmithing-star-dragon-lord-fist-guaranteed-bound-asmodian",
+    "resultItemId": "star-dragon-lord-fist",
+    "name": "Star Dragon Lord Fist",
+    "profession": "Blacksmithing",
+    "faction": "asmodian",
+    "rarity": "Epic",
+    "requiredMastery": 55,
+    "outputQty": 1,
+    "minSuccessRate": 1,
+    "maxSuccessRate": 1,
+    "variant": "guaranteed_bound",
+    "isTransferCraft": false,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "artisans-splendent-orichalcum-fist",
+        "name": "Artisan's Splendent Orichalcum Fist",
         "qty": 1
       },
       {
@@ -12100,6 +12990,37 @@
       {
         "itemId": "superior-dragon-scale-hardener-bound",
         "name": "Superior Dragon Scale Hardener (Bound)",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "handicrafting-enhanced-robust-balaur-scale",
+    "resultItemId": "enhanced-robust-balaur-scale",
+    "name": "Enhanced Robust Balaur Scale",
+    "profession": "Handicrafting",
+    "faction": "both",
+    "rarity": "Rare",
+    "requiredMastery": 95,
+    "outputQty": 1,
+    "minSuccessRate": 0.9520000000000001,
+    "maxSuccessRate": 0.982,
+    "variant": "standard",
+    "isTransferCraft": false,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "balaurs-essence",
+        "name": "Balaur's Essence",
+        "qty": 2
+      },
+      {
+        "itemId": "ultimate-dragon-scale-hardener-bound",
+        "name": "Ultimate Dragon Scale Hardener (Bound)",
         "qty": 1
       }
     ]
@@ -20163,6 +21084,37 @@
       {
         "itemId": "superior-dragon-leather-softener-bound",
         "name": "Superior Dragon Leather Softener (Bound)",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "armorsmithing-tanned-robust-balaur-leather",
+    "resultItemId": "tanned-robust-balaur-leather",
+    "name": "Tanned Robust Balaur Leather",
+    "profession": "Armorsmithing",
+    "faction": "both",
+    "rarity": "Rare",
+    "requiredMastery": 95,
+    "outputQty": 1,
+    "minSuccessRate": 0.9520000000000001,
+    "maxSuccessRate": 0.982,
+    "variant": "standard",
+    "isTransferCraft": false,
+    "transferFromItemId": null,
+    "comboType": "none",
+    "comboActivationRate": 0,
+    "comboSuccessRate": 1,
+    "comboYieldMultiplier": 1,
+    "ingredients": [
+      {
+        "itemId": "balaurs-essence",
+        "name": "Balaur's Essence",
+        "qty": 2
+      },
+      {
+        "itemId": "ultimate-dragon-leather-softener-bound",
+        "name": "Ultimate Dragon Leather Softener (Bound)",
         "qty": 1
       }
     ]
